@@ -1,0 +1,8 @@
+[
+  {
+    "id": "DUCK_WS_HEAD_SLOT",
+    "type": "json_flag",
+    "context": [ "ARMOR", "TOOL_ARMOR" ],
+    "info": "This gear <info>floats above your head</info> and prevents wearing any other gear of its type."
+  }
+]
