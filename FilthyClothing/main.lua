@@ -273,12 +273,12 @@ mod.bulk_wash = function(params)
   gapi.map_inv_edit(cleaning_params_pre)
 
   if volume_sum == 0 then
-    present_error( locale.gettext("There are no nearby clothes to clean" ), "" )
+    present_error(locale.gettext("There are no nearby clothes to clean"), "")
     return
   end
 
-  cleaning_requirements = cleaning_requirements * ( math.ceil(volume_sum / 50) )
-  
+  cleaning_requirements = cleaning_requirements * (math.ceil(volume_sum / 50))
+
   if
     present_error(
       locale.gettext("Are you sure you want to clean all nearby clothes?"),

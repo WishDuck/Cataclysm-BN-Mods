@@ -1,6 +1,6 @@
 [
+  // NOTE: Stat perks were merged into 1 +2 perk, vs 2 totalling 3
   {
-    "//": "NOTE: Stat perks are merged into 1 +2 perk vs 2 perks totalling +3",
     "type": "perk",
     "id": "duck_perk_str_up",
     "name": "Stronger",
@@ -41,8 +41,8 @@
     "enchantments": [
       { "values": [ { "value": "ARMOR", "multiply": -0.05 } ] },
     ],
-    "//": "Unported: Hauler; Reason: Not intresting nor useful",
   },
+  // Unported: Hauler; Reason: Not intresting nor useful
   {
     "type": "perk",
     "id": "duck_perk_vacationer",
@@ -52,8 +52,8 @@
     "enchantments": [
       { "values": [ { "value": "CLIMATE_CONTROL", "add": 250 } ] },
     ],
-    "//": "Unported: Thick Skull; Reason: Not intresting nor useful",
   },
+  // Unported: Thick Skull; Reason: Not intresting nor useful
   {
     "type": "perk",
     "id": "duck_perk_bloody_mess",
@@ -61,7 +61,6 @@
     "description": "For whatever reason you seem to always make a real mess of things.  Enemies you kill tend to explode into a mess of viscera.",
     "category": "Perk",
     "enchantments": [ { "values": [ { "value": "OVERKILL", "add": 100 } ] } ],
-    "//": "Unported: Thick Skull; Reason: Not intresting nor useful",
   },
   {
     "type": "perk",
@@ -96,8 +95,8 @@
     "enchantments": [
       { "values": [ { "value": "EFFECTIVE_FOCUS", "add": 10 } ] },
     ],
-    "//": "Unported: Recycler; Reason: Too complex for no reward. How to do mod compat too",
   },
+  // Unported: Recycler; Reason: Overly high complexity ( mod compat? ), little to no reward
   {
     "type": "perk",
     "id": "duck_perk_safety_net",
@@ -107,8 +106,8 @@
     "enchantments": [
       { "values": [ { "value": "FORCEFIELD_BULLET", "add": 5 } ] },
     ],
-    "//": "Unported: Lucky Dodge; Reason: Why is it dodging?",
   },
+  // Unported: Lucky Dodge; Reason: No different then an extended safety net which was considered too broken
   {
     "type": "perk",
     "id": "duck_perk_long_shot",
@@ -116,8 +115,11 @@
     "description": "You always ate your carrots, that good eyesight is paying off.  You can use ranged weapons effectively up to 4 more tiles away.",
     "category": "Perk",
     "enchantments": [ { "values": [ { "value": "RANGED_RANGE", "add": 4 } ] } ],
-    "//1": "Unported: Empath; Reason: Huh?",
-    "//2": "Unported: Iron Arm; Reason: Functionality is odd, no easy way to recreate",
-    "//3": "Unported: Skin & Bones; Reason: Lazy",
   },
+  /*
+  Unported:
+  - Empath; Reason: Doesn't make sense
+  - Iron Arm; Reason: Previously no easy way to recreate
+  - Skin & Bones; Reason: We dont track weight
+  */
 ]
