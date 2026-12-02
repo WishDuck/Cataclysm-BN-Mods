@@ -16,8 +16,8 @@
     "enchantments": [
       { "values": [ { "value": "SIGHT_RANGE", "multiply": 0.25 } ] },
     ],
-    "//": "Incomplete: Percussive Entry; Reason: lack of smash hooks",
   },
+  // Unported: Percussive Entry; Reason: Lack of smash hooks
   {
     "type": "perk",
     "id": "duck_perk_thick_skin",
@@ -43,13 +43,14 @@
     ],
   },
   {
+    // Currently unfinished
+    // Effect will be given via lua on attack
+    // It cannot be given by a spell because effects cannot increase damage dealt to target
     "type": "perk",
     "id": "duck_perk_bellringer",
     "name": "Bellringer",
     "description": "You're very good at the follow-through when your enemies are reeling.  Right after attacking a stunned or dazed target, your next attack does 33% more bash damage.",
     "category": "Perk",
-    "//1": "NOTE: Effect given by on hitting melee target, checking for stunned, downd for perk on character.",
-    "//2": "NOTE: Reason why it is not applied to target is there is no damage mult on target effects at this point.",
   },
   {
     "//": "Vengeful",
@@ -132,8 +133,8 @@
         ],
       },
     ],
-    "//": "Incomplete: Undying Loyalty; Reason, condition requires effecting allies, too much perf cost.",
   },
+  // Unported: Undying Loyalty; Reason: Perf cost, may be doable with new scaling enchantments
   {
     "type": "perk",
     "id": "duck_perk_ghost_stealth",
@@ -148,10 +149,10 @@
         ],
       },
     ],
-    "//": "Incomplete: Big Eater; Reason: doesn't make sense for cataclysm.",
   },
+  // Unported: Big Eater; Reason: Doesn't really make sense under restrictions
   {
-    "//1": "This and Tuck and Roll are nearly identical -> thus taken as one",
+    // Combination port of Tuck & Roll along with Catfall
     "type": "perk",
     "id": "duck_perk_catfall",
     "name": "Catfall",
@@ -160,8 +161,9 @@
     "enchantments": [
       { "values": [ { "value": "FALL_DAMAGE_MULT", "multiply": -0.4 } ] },
     ],
-    "//2": "Unported: Grit Your Teeth & Slippery Escape; Reason: Activatable, dont seem that powerful",
   },
+  // Unported: Grit Your Teeth; Reason: Activatable, not that powerful, thus not worth the space.
+  // Unported: Slippery Escape; Reason: Activatable, on the inverse this time, may be too broken.
   {
     "type": "perk",
     "id": "duck_perk_perfect_time",
@@ -252,7 +254,6 @@
         ],
       },
     ],
-    "//": "Unported: Quick recovery & Slippery Escape; Reason: too powerful",
   },
   {
     "type": "perk",
@@ -261,8 +262,8 @@
     "description": "You've always been able to fall asleep within a few minutes of closing your eyes, no matter what else is going on around you.  You have a much easier time falling asleep.",
     "category": "Perk",
     "enchantments": [ { "values": [ { "value": "SLEEPY", "add": 15 } ] } ],
-    "//": "Unported: Running in heels; Reason: hard to justify",
   },
+  // Unported: Running in heels; Reason: Funny, but no suitable mod compat, and not worth the effort
   {
     "type": "perk",
     "id": "duck_perk_early_to_rise",
@@ -307,9 +308,9 @@
         "values": [ { "value": "ARMOR", "multiply": -0.25 } ],
       },
     ],
-    "//1": "Unported: Second Wind; Reason, active effect",
-    "//2": "Unported: Hemophage & The Blood is the Life; Reason: doesn't thematically make sense ( maybe a patchmod? )",
   },
+  // Unported: Second Wind; Reason: Active effect, not as usful here
+  // Hemophage & The Blood is the Life; Reason: Would make more sense with a vampire mod
   {
     "type": "perk",
     "id": "duck_perk_fancy_footwork",
@@ -341,10 +342,13 @@
         ],
       },
     ],
-    "//1": "Unported: The three artifact perks; Reason: artifact resonance doesn't exist",
-    "//2": "Unported: Firstest Aid; Reason: Bandages aren't a problem here",
-    "//3": "Unported: Absit Invidia; Reason: Seems broken, maybe a high tier perk for it.",
   },
+  /*
+  Unported:
+  - The artifact perks; Reason: We dont have artifact resonance
+  - Firstest Aid; Reason: You never dont apply successfully, no good way to give the buff
+  - Absit Invidia; Reason: Nullifies an entire class of threat
+  */
   {
     "type": "perk",
     "id": "duck_perk_eating_window",
@@ -390,6 +394,11 @@
     "//1": "Unported: In a Crimson Mist; Reason: too powerful without debuff, debuff impossible",
     "//2": "Unported: Soup for the Soul; Reason: feels too limiting",
   },
+  /*
+  Unported:
+  - In a Crimson Mist; Reason: Cannot have effect targeting certain monster type without much hackery
+  - Soup for the Soul; Reason: Too limited effect, not good anyways
+  */
   {
     "type": "perk",
     "id": "duck_perk_nocturnal",
@@ -447,10 +456,13 @@
     "name": "Ascetic Empowerment",
     "description": "People talk about getting a high from fasting and for you that's true on a more visceral level.  You gain bonuses to all stats that scale with how hungry, thirsty, and tired you are.",
     "category": "Major Perk",
-    "//1": "Hunger: 0.04 -> 25% == 1 stat",
-    "//2": "Thirst: 0.008 -> 125 == 1 stat, so about parched for max effect",
-    "//3": "Fatigue: 0.01 -> 100 == 1 stat, so about dead tired for max effect",
-    "//4": "Total max effect is 12 stats if you constantly balance that blade",
+    /*
+    Buff explained:
+    Hunger: 0.04 -> 25% == 1 stat
+    Thirst: 0.008 -> 125 == 1 stat, parched ~= max effect
+    Fatigue: 0.01 -> 100 == 1 stat, dead tired ~= max effect
+    Total max effect -> +12 all stats
+    */
     "enchantments": [
       {
         "values": [
@@ -520,6 +532,7 @@
     ],
     "//1": "Unported: Stormwrought; Reason: Portal storms dont exist",
   },
+  // Unported: Stormwrought; Reason: No portal storms
   {
     "type": "item_action",
     "id": "DUCK_CLOSETLAND",
@@ -542,7 +555,8 @@
       "Being here is making you very sleepy. So sleepy that you cant really be productive here.",
     ],
     "permanent": true,
-    "//": "DDA version has you dead if you sleep here, lets just make it pointless to stay here instead.",
+    // Instead of death like the DDA version if you sleep here
+    // Lets just make it pointless to stay here instead.
     "base_enchantments": [
       {
         "values": [
@@ -560,8 +574,11 @@
     "description": "When you were little you remember thinking that your closet was a portal to a secret realm and if you just knew the way to open the path, you could find your way through to another world.  Well, you've found the way.\n\nWhen in a closet (walls or doors on all sides), activate this perk ( see usable things ) to transport you to a secret realm.  Reactivate this perk to transport you back to your entrance point.",
     "category": "Major Perk",
     "enchantments": [ { "fake_items": [ "duck_perk_fake_item_closetland" ] } ],
-    "//1": "Unported: Ewwww de Zombie; Reason: Pheremones already exist, not considered useful",
-    "//2": "Unported: Soothing the Savage Beast; Reason: Pets are already simple enough to get; Requires activate",
-    "//3": "Unported: Hive queen; Reason: Would require a persistent mutation",
   },
+  /*
+  Unported
+  - Ewwww de Zombie; Reason: Pheremones exist for a reason
+  - Soothing the Savage Beast; Reason: Pets are already simple enough, another activate
+  - Hive Queen; Reason: Requires faction edits which is painful
+  */
 ]
