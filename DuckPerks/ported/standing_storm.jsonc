@@ -33,6 +33,10 @@
       },
     ],
   },
+  // Bellringer Perk Stuff
+  // Currently unfinished
+  // Effect will be given via lua on attack
+  // It cannot be given by a spell because effects cannot increase damage dealt to target
   {
     "type": "effect_type",
     "id": "duck_perk_effect_bellringer",
@@ -43,17 +47,14 @@
     ],
   },
   {
-    // Currently unfinished
-    // Effect will be given via lua on attack
-    // It cannot be given by a spell because effects cannot increase damage dealt to target
     "type": "perk",
     "id": "duck_perk_bellringer",
     "name": "Bellringer",
     "description": "You're very good at the follow-through when your enemies are reeling.  Right after attacking a stunned or dazed target, your next attack does 33% more bash damage.",
     "category": "Perk",
   },
+  // Vengeful Perk Stuff
   {
-    "//": "Vengeful",
     "type": "SPELL",
     "id": "duck_perk_gain_effect_vengeful",
     "name": { "str": "Vengeful Activator" },
@@ -92,8 +93,8 @@
       },
     ],
   },
+  // Twice Shy Perk Stuff
   {
-    "//": "Twice shy",
     "type": "SPELL",
     "id": "duck_perk_gain_twice_shy",
     "name": { "str": "Twice Shy Activator" },
@@ -172,8 +173,8 @@
     "category": "Perk",
     "enchantments": [ { "flags": [ "WATCH", "INTERNAL_ALARMCLOCK" ] } ],
   },
+  // Uncanny Dodge Perk Stuff
   {
-    "//": "Uncanny Dodge perk",
     "type": "SPELL",
     "id": "duck_perk_no_uncanny_dodge",
     "name": { "str": "Uncanny Dodge Preventer" },
@@ -533,13 +534,13 @@
     "//1": "Unported: Stormwrought; Reason: Portal storms dont exist",
   },
   // Unported: Stormwrought; Reason: No portal storms
+  // Closetland Perk Stuff
   {
     "type": "item_action",
     "id": "DUCK_CLOSETLAND",
     "name": "Access Closetland",
   },
   {
-    "//": "Closetland",
     "type": "TOOL",
     "id": "duck_perk_fake_item_closetland",
     "copy-from": "fake_item",
