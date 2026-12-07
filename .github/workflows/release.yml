@@ -34,6 +34,7 @@ jobs:
         uses: actions/checkout@v5
         with:
           repository: cataclysmbn/Cataclysm-BN
+          path: lang
           sparse-checkout: lang/
           sparse-checkout-cone-mode: false
           fetch-depth: 1
@@ -45,12 +46,12 @@ jobs:
           source .venv/bin/activate
           uv pip install polib "luaparser>=3.3.1"
 
-          lang/extract_json_strings.py --project "FilthyClothing" \
+          lang/lang/extract_json_strings.py --project "FilthyClothing" \
             --output FilthyClothing.pot -i FilthyClothing
-          lang/dedup_json_strings.py FilthyClothing.pot
-          lang/extract_json_strings.py --project "DuckPerks" \
+          lang/lang/dedup_json_strings.py FilthyClothing.pot
+          lang/lang/extract_json_strings.py --project "DuckPerks" \
             --output DuckPerks.pot -i DuckPerks
-          lang/dedup_json_strings.py DuckPerks.pot
+          lang/lang/dedup_json_strings.py DuckPerks.pot
 
       - name: Archive folders
         run: |
