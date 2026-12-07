@@ -1,0 +1,75 @@
+name: Release
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      stable: { description: Last Cataclysm BN Stable Version, required: true, type: number, default: 0 }
+      major: { description: Major Update Counter, required: true, type: number }
+      minor: { description: Minor Update Counter, required: true, type: number, default: 0 }
+
+env:
+  VERSION: "${{ github.event_name == 'release' && github.event.release.tag_name ||
+    format('{0}.{1}.{2}', inputs.stable, inputs.major, inputs.minor)}}"
+
+permissions:
+  contents: write
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+
+      - name: "Install gettext tools"
+        run: sudo apt-get install -y gettext
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v7
+
+      - name: Checkout PO Extractors
+        uses: actions/checkout@v5
+        with:
+          repository: cataclysmbn/Cataclysm-BN
+          sparse-checkout: lang
+          fetch-depth: 1
+
+      - name: Make Translation Files
+        run: |
+          uv python install --default
+          uv venv
+          source .venv/bin/activate
+          uv pip install polib "luaparser>=3.3.1"
+
+          lang/extract_json_strings.sh --project "FilthyClothing" \
+            --output FilthyClothing.pot -i FilthyClothing
+          lang/dedup_json_strings.sh FilthyClothing.pot
+          lang/extract_json_strings.sh --project "DuckPerks" \
+            --output DuckPerks.pot -i DuckPerks
+          lang/dedup_json_strings.sh DuckPerks.pot
+
+      - name: Archive folders
+        run: |
+          cp LICENSE DuckPerks/
+          cp LICENSE FilthyClothing/
+          zip -r DuckPerks.zip DuckPerks
+          zip -r FilthyClothing.zip FilthyClothing
+
+      - name: Upload to releases
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          gh release upload "$TAG" --clobber \
+            DuckPerks.zip \
+            DuckPerks.pot \
+            FilthyClothing.zip \
+            FilthyClothing.pot
+          gh release upload "nightly" --clobber \
+            DuckPerks.zip \
+            DuckPerks.pot \
+            FilthyClothing.zip \
+            FilthyClothing.pot
