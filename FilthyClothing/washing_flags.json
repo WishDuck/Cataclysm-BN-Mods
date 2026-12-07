@@ -5,6 +5,8 @@
     "info": "This clothing is <bad>filthy</bad> and is <info>very unpleasant to wear</info>.",
     "context": [],
     "craft_inherit": true,
+    "disassemble_inherit": true,
+    "blocks_crafting": true,
     "inherit": true,
     "tag": "(filthy)",
     "dynamic_color": "c_brown",
@@ -14,8 +16,6 @@
     "type": "json_flag",
     "info": "This clothing is <good>refreshingly clean</good> and is <info>pleasant to wear</info>.",
     "context": [],
-    "craft_inherit": true,
-    "inherit": true,
     "tag": "(clean)",
   },
 ]
