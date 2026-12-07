@@ -212,14 +212,14 @@ end
 
 ---@param item Item
 clean_item = function(item)
-  item:set_flag(flag_CLEAN)
+  if item:is_armor() then item:set_flag(flag_CLEAN) end
   item:unset_flag(flag_FILTHY)
 end
 
 ---@param params bulk_item_params
 mod.get_cleanable_clothes = function(params)
   local item = params.item
-  return item:is_armor() and ((not item:has_flag(flag_CLEAN)) or item:has_flag(flag_FILTHY))
+  return (item:is_armor() and (not item:has_flag(flag_CLEAN))) or item:has_flag(flag_FILTHY)
 end
 
 ---@param params ItemUseParams
