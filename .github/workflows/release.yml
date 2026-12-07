@@ -35,8 +35,15 @@ jobs:
         with:
           repository: cataclysmbn/Cataclysm-BN
           path: Cataclysm-BN
-          sparse-checkout: lang
+          sparse-checkout: |
+            lang/
           fetch-depth: 1
+
+      - name: Inspect checkout
+        run: |
+          pwd
+          ls -la .
+          ls -la lang
 
       - name: Make Translation Files
         run: |
@@ -45,12 +52,12 @@ jobs:
           source .venv/bin/activate
           uv pip install polib "luaparser>=3.3.1"
 
-          Cataclysm-BN/lang/extract_json_strings.sh --project "FilthyClothing" \
+          lang/extract_json_strings.sh --project "FilthyClothing" \
             --output FilthyClothing.pot -i FilthyClothing
-          Cataclysm-BN/lang/dedup_json_strings.sh FilthyClothing.pot
-          Cataclysm-BN/lang/extract_json_strings.sh --project "DuckPerks" \
+          lang/dedup_json_strings.sh FilthyClothing.pot
+          lang/extract_json_strings.sh --project "DuckPerks" \
             --output DuckPerks.pot -i DuckPerks
-          Cataclysm-BN/lang/dedup_json_strings.sh DuckPerks.pot
+          lang/dedup_json_strings.sh DuckPerks.pot
 
       - name: Archive folders
         run: |
