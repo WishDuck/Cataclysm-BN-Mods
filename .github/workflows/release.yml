@@ -48,10 +48,10 @@ jobs:
 
           lang/lang/extract_json_strings.py --project "FilthyClothing" \
             --output FilthyClothing.pot -i FilthyClothing
-          lang/lang/dedup_json_strings.py FilthyClothing.pot
+          lang/lang/dedup_pot_file.py FilthyClothing.pot
           lang/lang/extract_json_strings.py --project "DuckPerks" \
             --output DuckPerks.pot -i DuckPerks
-          lang/lang/dedup_json_strings.py DuckPerks.pot
+          lang/lang/dedup_pot_file.py DuckPerks.pot
 
       - name: Archive folders
         run: |
