@@ -24,34 +24,32 @@ end
 -- Called every 30 minutes and on every game load
 ench_cond.moon_phase_update = function() moon_phase = gapi.current_turn():moon_phase() end
 
--- Wielded Weapon Category
-local current_weapon_categories = {}
-
-ench_cond.add_weapon_cat_condition = function(id, weapon_category)
-  local cond = {}
-  -- TODO: Make this character based instead of based off what the avatar is wielding
-  cond.global = function()
-    for i, cat in ipairs(current_weapon_categories) do
-      if cat == weapon_category then return true end
-    end
-    return false
+---@param who Character
+---@param item Item
+-- NOTES: This will likely need to be updated somehow
+--        if multiwield is ever implemented
+ench_cond.weapon_category_clear = function(who, item)
+  local weap_cats = item:weapon_categories()
+  for ii, cat in ipairs(weap_cats) do
+    -- I.E. DUCK_WEAPON_CAT_SHOTGUNS
+    who:remove_value("DUCK_WEAPON_CAT_" .. cat:str())
   end
-  game.add_lua_condition(id, cond)
+  who:set_value("DUCK_WEAPON_CAT_NONE", "TRUE")
 end
 
-ench_cond.weapon_category_clear = function() current_weapon_categories = { "NONE" } end
-
-ench_cond.weapon_category_update = function()
-  current_weapon_categories = {}
-  for i, weap in ipairs(gapi.get_avatar():wielded_items()) do
-    if weap ~= nil then
-      local weap_cats = weap:weapon_categories()
-      for ii, cat in ipairs(weap_cats) do
-        table.insert(current_weapon_categories, cat:str())
-      end
-    end
+---@param who Character
+---@param item Item
+-- NOTES: This will likely need to be updated somehow
+--        if multiwield is ever implemented
+ench_cond.weapon_category_update = function(who, item)
+  local weap_cats = item:weapon_categories()
+  for _, cat in ipairs(weap_cats) do
+    -- I.E. DUCK_WEAPON_CAT_SHOTGUNS
+    who:set_value("DUCK_WEAPON_CAT_" .. cat:str(), "TRUE")
   end
-  if current_weapon_categoires == {} then current_weapon_categories = { "NONE" } end
+  if #weap_cats == 0 then
+    who:set_value("DUCK_WEAPON_CAT_NONE", "TRUE")
+  end
 end
 
 ench_cond.init_sleepy_condition = function()
