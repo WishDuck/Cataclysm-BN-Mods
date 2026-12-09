@@ -1,0 +1,89 @@
+[
+  // Wishstealer perks
+  // These all give large benefits, but at the cost of being random
+  // Gained through horrific means
+  {
+    "type": "perk",
+    "id": "duck_perk_wishstealer_luck",
+    "name": "Wishstealer ( Luck )",
+    "description": "Time after time you stole a wish, eventually you focused hard enough on being lucker. Perhaps stealing the wishes isn't ideal.\nGain 50% chance to dodge bullets, but lose 20 ballistic resistance",
+    "category": "Major Perks",
+    "enchantments": [
+      {
+        "values": [
+          { "value": "ARMOR_BULLET", "add": 20 },
+          { "value": "UNCANNY_DODGE", "add": 50 },
+        ],
+      },
+    ],
+  },
+  {
+    "type": "perk",
+    "id": "duck_perk_wishstealer_friends",
+    "name": "Wishstealer ( Friends )",
+    "description": "Time after time you stole a wish, eventually focusing on having friends in these horrible times. Perhaps stealing the wishes isn't ideal.\nYou can always persuade people, but you will never be able to threaten anyone again.",
+    "category": "Major Perks",
+    "enchantments": [
+      {
+        "values": [
+          { "value": "PERSUADE", "add": 1000 },
+          { "value": "INTIMIDATE", "add": -1000 },
+        ],
+      },
+    ],
+  },
+  // Wishstealer ( Invisibility )
+  {
+    "type": "SPELL",
+    "id": "duck_perk_wishstealer_invisibility",
+    "name": "Sneaky to all!",
+    "description": "You debugged in this spell!  How could you.",
+    "valid_targets": [ "self" ],
+    "flags": [ "NO_EXPLOSION_VFX" ],
+    "effect": "target_attack",
+    "effect_str": "duck_perk_effect_wishstealer_invisibility",
+    // Between 30s and 90s
+    "min_duration": 3000,
+    "max_duration": 9000,
+  },
+  {
+    "type": "effect_type",
+    "id": "duck_perk_effect_wishstealer_invisibility",
+    "name": [ "Invisible" ],
+    "desc": [
+      "Your wish to hide has made you invisible. And the world too you",
+    ],
+    "max_duration": "90 s",
+    "show_in_info": true,
+    "base_enchantments": [
+      {
+        "ench_effects": [ { "effect": "invisibility", "intensity": 1 } ],
+        "flags": [ "BLIND" ],
+      },
+    ],
+  },
+  {
+    "type": "perk",
+    "id": "duck_perk_wishstealer_invisibility",
+    "name": "Wishstealer ( Invisibility )",
+    "description": "Time after time you stole a wish, accumulating in your desire to hide. Wishes always seem to backlash somehow though.\nYou randomly become invisible, while invisible you are blind.",
+    "category": "Major Perks",
+    "enchantments": [
+      {
+        "intermittent_activation": {
+          "effects": [
+            {
+              "frequency": "5 minutes",
+              "spell_effects": [
+                {
+                  "id": "duck_perk_wishstealer_invisibility",
+                  "hit_self": true,
+                },
+              ],
+            },
+          ],
+        },
+      },
+    ],
+  },
+]
