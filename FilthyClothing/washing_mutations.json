@@ -30,7 +30,7 @@
     "name": { "str": "Sweaty" },
     "points": -1,
     "starting_trait": true,
-    "description": "You sweat more then most people. Causing your clothes to become unclean much faster then normal. On the bright side, you tolerate higher temperatures better then most",
+    "description": "You sweat more then most people. This causes your clothes to become unclean much faster then normal, and causes you to become thirsty faster. On the bright side, you tolerate higher temperatures better then most",
     "mut_enchantments": [
       {
         "values": [

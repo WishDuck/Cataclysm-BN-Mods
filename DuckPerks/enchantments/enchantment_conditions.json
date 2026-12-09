@@ -33,6 +33,14 @@
     "condition_info": "While wielding nothing",
   },
   {
+    "id": "DUCK_WIELDED_MESSY",
+    "type": "enchantment_condition",
+    "condition_type": "character",
+    "condition_function": "variable",
+    "condition_parameters": { "var_name": "DUCK_WEAPON_FLAG_NONE", "var_value": "TRUE" },
+    "condition_info": "While wielding a powered weapon",
+  },
+  {
     "//1": "Moon phases; Also all handled with the same logic",
     "id": "DUCK_NEW_MOON",
     "type": "enchantment_condition",

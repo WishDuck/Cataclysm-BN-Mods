@@ -81,9 +81,16 @@ end
 -- The actual perk additions
 mod.add_perks(require("ported/standing_storm"), "standing_storm")
 mod.add_perks(require("ported/bombastic_slacks"), "bombastic_slacks")
+mod.add_perks(require("ported/shadow_ferret"), "shadow_ferret")
 mod.add_perks(require("perks/chaosvolt"), "chaosvolt")
+mod.add_perks(require("perks/perks"), "generic_perks")
+-- Odviously crazycata compat
 if util.has_active_mod("crazy_cataclysm") then
   mod.add_perks(require("mod_interactions/crazy_cataclysm/perks"), "crazycata")
+end
+-- Dont let players get 2 speedydex copies
+if not util.has_active_mod("speedydex") then
+  mod.add_perks(require("perks/stats_through_stats"), "statsthroughstats")
 end
 
 -- Perk Selection UI
