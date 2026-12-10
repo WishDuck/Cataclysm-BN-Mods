@@ -19,14 +19,7 @@
     "type": "vehicle_part",
     "name": "external R.A.I.N solar carbon fiber wing",
     "location": "structural",
-    "extend": {
-      "flags": [
-        "PROTUSION",
-        "EXTENDABLE",
-        "BOARDABLE",
-        "SEAT_REQUIRES_BALANCE",
-      ],
-    },
+    "extend": { "flags": [ "PROTUSION", "EXTENDABLE", "BOARDABLE", "SEAT_REQUIRES_BALANCE" ] },
     "shapes": [
       { "direction": "left", "symbol": "y" },
       { "direction": "right", "symbol": "u" },

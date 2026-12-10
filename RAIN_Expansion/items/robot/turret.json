@@ -16,11 +16,7 @@
     "color": "blue",
     "skill": "smg",
     "range": 16,
-    "ranged_damage": {
-      "damage_type": "heat",
-      "amount": 6,
-      "armor_penetration": 10,
-    },
+    "ranged_damage": { "damage_type": "heat", "amount": 6, "armor_penetration": 10 },
     "dispersion": 15,
     "durability": 8,
     "modes": [ [ "DEFAULT", "semi", 1 ] ],

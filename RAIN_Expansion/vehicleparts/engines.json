@@ -11,14 +11,7 @@
     "backfire_freq": 20,
     "noise_factor": 15,
     "damaged_power_factor": 0.25,
-    "flags": [
-      "ENGINE",
-      "E_COMBUSTION",
-      "E_ALTERNATOR",
-      "E_HIGHER_SKILL",
-      "E_HEATER",
-      "E_COLD_START",
-    ],
+    "flags": [ "ENGINE", "E_COMBUSTION", "E_ALTERNATOR", "E_HIGHER_SKILL", "E_HEATER", "E_COLD_START" ],
     "description": "A combustion engine.  Burns fuel from a tank in the vehicle.",
     "fuel_type": "c_hydrogen_gas",
     "fuel_options": [ "c_hydrogen_gas" ],
@@ -37,23 +30,12 @@
     "power": 64000,
     "energy_consumption": 128000,
     "requirements": {
-      "install": {
-        "skills": [ [ "mechanics", 5 ] ],
-        "time": "60 m",
-        "using": [ [ "vehicle_bolt", 1 ] ],
-      },
-      "removal": {
-        "skills": [ [ "mechanics", 3 ] ],
-        "time": "30 m",
-        "using": [ [ "vehicle_bolt", 1 ] ],
-      },
+      "install": { "skills": [ [ "mechanics", 5 ] ], "time": "60 m", "using": [ [ "vehicle_bolt", 1 ] ] },
+      "removal": { "skills": [ [ "mechanics", 3 ] ], "time": "30 m", "using": [ [ "vehicle_bolt", 1 ] ] },
       "repair": {
         "skills": [ [ "mechanics", 8 ] ],
         "time": "60 m",
-        "using": [
-          [ "welding_standard", 5 ],
-          [ "vehicle_repair_electronics", 5 ],
-        ],
+        "using": [ [ "welding_standard", 5 ], [ "vehicle_repair_electronics", 5 ] ],
       },
     },
   },

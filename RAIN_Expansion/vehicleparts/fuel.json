@@ -17,10 +17,7 @@
       "install": {
         "skills": [ [ "mechanics", 1 ] ],
         "time": "20 m",
-        "qualities": [
-          { "id": "WRENCH", "level": 1 },
-          { "id": "DRILL", "level": 1 },
-        ],
+        "qualities": [ { "id": "WRENCH", "level": 1 }, { "id": "DRILL", "level": 1 } ],
       },
       "removal": {
         "skills": [ [ "mechanics", 1 ] ],

@@ -12,10 +12,7 @@
         "time": "40 m",
         "using": [ [ "welding_standard", 20 ] ],
       },
-      "removal": {
-        "skills": [ [ "mechanics", 6 ] ],
-        "qualities": [ { "id": "SAW_M", "level": 1 } ],
-      },
+      "removal": { "skills": [ [ "mechanics", 6 ] ], "qualities": [ { "id": "SAW_M", "level": 1 } ] },
       "repair": {
         "skills": [ [ "mechanics", 7 ] ],
         "time": "10 m",

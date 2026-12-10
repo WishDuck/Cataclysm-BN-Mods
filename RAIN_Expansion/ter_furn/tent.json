@@ -49,14 +49,7 @@
     "name": "R.A.I.N. carbon fiber solar tent flap",
     "description": "This carbon fiber canvas flap door could be pulled aside. If you examine it closely, you could peek outside.",
     "looks_like": "f_large_canvas_door",
-    "flags": [
-      "FLAMMABLE_HARD",
-      "DOOR",
-      "NOITEM",
-      "SUN_ROOF_ABOVE",
-      "NO_SCENT",
-      "BLOCK_WIND",
-    ],
+    "flags": [ "FLAMMABLE_HARD", "DOOR", "NOITEM", "SUN_ROOF_ABOVE", "NO_SCENT", "BLOCK_WIND" ],
     "open": "f_duck_rain_solar_tent_door_o",
     "examine_action": "door_peephole",
     "bash": {

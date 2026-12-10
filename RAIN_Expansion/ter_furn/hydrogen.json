@@ -29,15 +29,9 @@
         { "item": "carbon_fiber_filament", "count": [ 50, 100 ] },
         { "item": "water_faucet", "prob": 50 },
       ],
-      "ranged": {
-        "reduction": [ 10, 10 ],
-        "destroy_threshold": 20,
-        "block_unaimed_chance": "75%",
-      },
+      "ranged": { "reduction": [ 10, 10 ], "destroy_threshold": 20, "block_unaimed_chance": "75%" },
     },
-    "deconstruct": {
-      "items": [ { "item": "duck_rain_compressed_hydrogen_tank" } ],
-    },
+    "deconstruct": { "items": [ { "item": "duck_rain_compressed_hydrogen_tank" } ] },
   },
   {
     "type": "furniture",
@@ -95,11 +89,7 @@
         { "item": "cu_pipe", "count": [ 1, 3 ] },
       ],
       "//": "Variable reduction since might hit more or less material.",
-      "ranged": {
-        "reduction": [ 8, 15 ],
-        "destroy_threshold": 50,
-        "block_unaimed_chance": "25%",
-      },
+      "ranged": { "reduction": [ 8, 15 ], "destroy_threshold": 50, "block_unaimed_chance": "25%" },
     },
   },
   {
@@ -154,9 +144,7 @@
       "allowed_liquids": [ "c_hydrogen_gas" ],
       "transformer": {
         "tick_interval": "5 m",
-        "transforms": [
-          { "outputs": [ { "liquid": "c_hydrogen_gas", "amount": "2 L" } ] },
-        ],
+        "transforms": [ { "outputs": [ { "liquid": "c_hydrogen_gas", "amount": "2 L" } ] } ],
       },
     },
     "active": [
