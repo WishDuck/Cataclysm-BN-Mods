@@ -47,9 +47,7 @@ ench_cond.weapon_category_update = function(who, item)
     -- I.E. DUCK_WEAPON_CAT_SHOTGUNS
     who:set_value("DUCK_WEAPON_CAT_" .. cat:str(), "TRUE")
   end
-  if #weap_cats == 0 then
-    who:set_value("DUCK_WEAPON_CAT_NONE", "TRUE")
-  end
+  if #weap_cats == 0 then who:set_value("DUCK_WEAPON_CAT_NONE", "TRUE") end
 end
 
 ench_cond.init_sleepy_condition = function()

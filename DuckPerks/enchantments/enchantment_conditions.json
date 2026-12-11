@@ -5,10 +5,7 @@
     "type": "enchantment_condition",
     "condition_type": "character",
     "condition_function": "variable",
-    "condition_parameters": {
-      "var_name": "DUCK_WEAPON_CAT_SHOTGUN",
-      "var_value": "TRUE"
-    },
+    "condition_parameters": { "var_name": "DUCK_WEAPON_CAT_SHOTGUN", "var_value": "TRUE" },
     "condition_info": "While wielding a shotgun",
   },
   {
@@ -16,10 +13,7 @@
     "type": "enchantment_condition",
     "condition_type": "character",
     "condition_function": "variable",
-    "condition_parameters": {
-      "var_name": "DUCK_WEAPON_CAT_PISTOL",
-      "var_value": "TRUE"
-    },
+    "condition_parameters": { "var_name": "DUCK_WEAPON_CAT_PISTOL", "var_value": "TRUE" },
     "condition_info": "While wielding a pistol",
   },
   {
@@ -27,10 +21,7 @@
     "type": "enchantment_condition",
     "condition_type": "character",
     "condition_function": "variable",
-    "condition_parameters": {
-      "var_name": "DUCK_WEAPON_CAT_DUELING_SWORDS",
-      "var_value": "TRUE"
-    },
+    "condition_parameters": { "var_name": "DUCK_WEAPON_CAT_DUELING_SWORDS", "var_value": "TRUE" },
     "condition_info": "While wielding a dueling sword",
   },
   {
@@ -38,10 +29,7 @@
     "type": "enchantment_condition",
     "condition_type": "character",
     "condition_function": "variable",
-    "condition_parameters": {
-      "var_name": "DUCK_WEAPON_CAT_NONE",
-      "var_value": "TRUE"
-    },
+    "condition_parameters": { "var_name": "DUCK_WEAPON_CAT_NONE", "var_value": "TRUE" },
     "condition_info": "While wielding nothing",
   },
   {
