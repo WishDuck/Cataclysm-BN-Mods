@@ -1,9 +1,11 @@
 <!-- Unless it's odvious, you shouldn't ignore this -->
 
 ## Why did you change it
+
 <!-- e.g xyz was broken / xyz was too powerful with xyz -->
 
 ## What did you change
+
 <!--
 For long changes step by step is best, anything works for short
 1: added mod interactions helper
@@ -11,12 +13,15 @@ For long changes step by step is best, anything works for short
 -->
 
 ## Any alternative methods
+
 <!-- Did you consider anything else? -->
 
 ## Testing done & Testing recommendations
+
 <!-- Describe how you tested it, and what *you* think this *could* effect -->
 
 ## Additional context
+
 <!-- Anything that does not fit above -->
 
 ## Checklist

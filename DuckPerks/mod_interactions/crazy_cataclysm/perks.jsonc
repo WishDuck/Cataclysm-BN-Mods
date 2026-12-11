@@ -10,10 +10,7 @@
     "category": "Major Perks",
     "enchantments": [
       {
-        "values": [
-          { "value": "ARMOR_BULLET", "add": 20 },
-          { "value": "UNCANNY_DODGE", "add": 50 },
-        ],
+        "values": [ { "value": "ARMOR_BULLET", "add": 20 }, { "value": "UNCANNY_DODGE", "add": 50 } ],
       },
     ],
   },
@@ -25,10 +22,7 @@
     "category": "Major Perks",
     "enchantments": [
       {
-        "values": [
-          { "value": "PERSUADE", "add": 1000 },
-          { "value": "INTIMIDATE", "add": -1000 },
-        ],
+        "values": [ { "value": "PERSUADE", "add": 1000 }, { "value": "INTIMIDATE", "add": -1000 } ],
       },
     ],
   },
@@ -50,16 +44,11 @@
     "type": "effect_type",
     "id": "duck_perk_effect_wishstealer_invisibility",
     "name": [ "Invisible" ],
-    "desc": [
-      "Your wish to hide has made you invisible. And the world too you",
-    ],
+    "desc": [ "Your wish to hide has made you invisible. And the world too you" ],
     "max_duration": "90 s",
     "show_in_info": true,
     "base_enchantments": [
-      {
-        "ench_effects": [ { "effect": "invisibility", "intensity": 1 } ],
-        "flags": [ "BLIND" ],
-      },
+      { "ench_effects": [ { "effect": "invisibility", "intensity": 1 } ], "flags": [ "BLIND" ] },
     ],
   },
   {
@@ -74,12 +63,7 @@
           "effects": [
             {
               "frequency": "5 minutes",
-              "spell_effects": [
-                {
-                  "id": "duck_perk_wishstealer_invisibility",
-                  "hit_self": true,
-                },
-              ],
+              "spell_effects": [ { "id": "duck_perk_wishstealer_invisibility", "hit_self": true } ],
             },
           ],
         },

@@ -6,9 +6,7 @@
     "category": "WORKSHOP",
     "required_skills": [ [ "fabrication", 4 ], [ "electronics", 2 ] ],
     "time": "2 h",
-    "qualities": [
-      [ { "id": "WELD", "level": 2 }, { "id": "GLARE", "level": 2 } ],
-    ],
+    "qualities": [ [ { "id": "WELD", "level": 2 }, { "id": "GLARE", "level": 2 } ] ],
     "using": [ [ "soldering_standard", 20 ] ],
     "components": [
       [ [ "sheet_metal", 12 ] ],
