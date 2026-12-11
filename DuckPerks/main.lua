@@ -1,5 +1,4 @@
 local mod = game.mod_runtime[game.current_mod]
-local storage = game.mod_storage[game.current_mod]
 mod.ench = require("enchantments/enchantment")
 local util = require("utilities")
 local perk_level = require("level")
@@ -35,7 +34,10 @@ local function finalize_perk(perk, debug_name)
     )
     return nil
   end
-  if perk.condition_string == nil or type(perk.condition_string) ~= "string" then
+  if
+    perk.condition_string == nil
+    or (type(perk.condition_string) ~= "string" and type(perk.condition_string) ~= "function")
+  then
     debugmsg(
       string.format("Invalid perk given; Lacks a condition string; Perk from %s/%s", game.current_mod, debug_name)
     )
@@ -81,7 +83,7 @@ mod.add_perks(require("ported/standing_storm"), "standing_storm")
 mod.add_perks(require("ported/bombastic_slacks"), "bombastic_slacks")
 mod.add_perks(require("perks/chaosvolt"), "chaosvolt")
 if util.has_active_mod("crazy_cataclysm") then
-  -- mod.add_perks(require("mod_interactions/crazy_cataclysm/perks"), "crazycata")
+  mod.add_perks(require("mod_interactions/crazy_cataclysm/perks"), "crazycata")
 end
 
 -- Perk Selection UI
@@ -174,7 +176,7 @@ mod.select_perks = function(who, perk_list, perks_left, perks_total, title)
   ui:desc_enabled(true)
 
   local info_text = ""
-    .. string.format(locale.gettext("Perks To Chose: %s\n"), perks_left, basic_perks_total)
+    .. string.format(locale.gettext("Perks To Chose: %s\n"), perks_left)
     .. string.format(locale.gettext("Total Perks: %s\n"), perks_total)
   ui:text(info_text)
 
@@ -182,7 +184,13 @@ mod.select_perks = function(who, perk_list, perks_left, perks_total, title)
     if not who:has_perk(perk.id) then
       local passes = perk.condition(who)
       if passes or perk.show_if_condition_false then
-        local desc = perk.condition_string .. "\n"
+        local desc
+        if type(perk.condition_string) == "string" then
+          desc = perk.condition_string .. "\n"
+        else
+          desc = perk.condition_string(who) .. "\n"
+        end
+
         local name = perk.id:obj():get_name()
         if passes then
           desc = util.color_good(desc)

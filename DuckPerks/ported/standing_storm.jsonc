@@ -13,11 +13,9 @@
     "name": "Eagle Eyes",
     "description": "Your sharp gazes misses little. +25% to unenhanced sight range",
     "category": "Perk",
-    "enchantments": [
-      { "values": [ { "value": "SIGHT_RANGE", "multiply": 0.25 } ] },
-    ],
-    "//": "Incomplete: Percussive Entry; Reason: lack of smash hooks",
+    "enchantments": [ { "values": [ { "value": "SIGHT_RANGE", "multiply": 0.25 } ] } ],
   },
+  // Unported: Percussive Entry; Reason: Lack of smash hooks
   {
     "type": "perk",
     "id": "duck_perk_thick_skin",
@@ -26,21 +24,20 @@
     "category": "Perk",
     "enchantments": [
       {
-        "values": [
-          { "value": "ARMOR_BASH", "add": -2 },
-          { "value": "BLISTER_COUNT", "add": -5 },
-        ],
+        "values": [ { "value": "ARMOR_BASH", "add": -2 }, { "value": "BLISTER_COUNT", "add": -5 } ],
       },
     ],
   },
+  // Bellringer Perk Stuff
+  // Currently unfinished
+  // Effect will be given via lua on attack
+  // It cannot be given by a spell because effects cannot increase damage dealt to target
   {
     "type": "effect_type",
     "id": "duck_perk_effect_bellringer",
     "name": [ "Rung a Bell" ],
     "desc": [ "You just rung a bell, lets ring it harder next time." ],
-    "base_enchantments": [
-      { "values": [ { "value": "MELEE_DAMAGE_BASH", "multiply": 0.33 } ] },
-    ],
+    "base_enchantments": [ { "values": [ { "value": "MELEE_DAMAGE_BASH", "multiply": 0.33 } ] } ],
   },
   {
     "type": "perk",
@@ -48,11 +45,9 @@
     "name": "Bellringer",
     "description": "You're very good at the follow-through when your enemies are reeling.  Right after attacking a stunned or dazed target, your next attack does 33% more bash damage.",
     "category": "Perk",
-    "//1": "NOTE: Effect given by on hitting melee target, checking for stunned, downd for perk on character.",
-    "//2": "NOTE: Reason why it is not applied to target is there is no damage mult on target effects at this point.",
   },
+  // Vengeful Perk Stuff
   {
-    "//": "Vengeful",
     "type": "SPELL",
     "id": "duck_perk_gain_effect_vengeful",
     "name": { "str": "Vengeful Activator" },
@@ -83,16 +78,10 @@
     "name": "Vengeful",
     "description": "Oh, they're not getting away with THAT.  You do +15% damage for two turns after you're hit.",
     "category": "Perk",
-    "enchantments": [
-      {
-        "hit_me_effect": [
-          { "id": "duck_perk_gain_effect_vengeful", "hit_self": true },
-        ],
-      },
-    ],
+    "enchantments": [ { "hit_me_effect": [ { "id": "duck_perk_gain_effect_vengeful", "hit_self": true } ] } ],
   },
+  // Twice Shy Perk Stuff
   {
-    "//": "Twice shy",
     "type": "SPELL",
     "id": "duck_perk_gain_twice_shy",
     "name": { "str": "Twice Shy Activator" },
@@ -107,15 +96,10 @@
     "type": "effect_type",
     "id": "duck_perk_effect_twice_shy",
     "name": [ "Twice Shy" ],
-    "desc": [
-      "That first time really smarts.  +2 effective dodge, +1 dodge attempt.",
-    ],
+    "desc": [ "That first time really smarts.  +2 effective dodge, +1 dodge attempt." ],
     "base_enchantments": [
       {
-        "values": [
-          { "value": "BONUS_DODGE", "add": 1 },
-          { "value": "SKILL_LEVEL_DODGE", "add": 2 },
-        ],
+        "values": [ { "value": "BONUS_DODGE", "add": 1 }, { "value": "SKILL_LEVEL_DODGE", "add": 2 } ],
       },
     ],
   },
@@ -125,15 +109,9 @@
     "name": "Twice Shy",
     "description": "Pain is really painful; best to avoid it.  For five turns after you are hit, you gain +1 bonus dodge and +2 dodge skill.",
     "category": "Perk",
-    "enchantments": [
-      {
-        "hit_me_effect": [
-          { "id": "duck_perk_gain_twice_shy", "hit_self": true },
-        ],
-      },
-    ],
-    "//": "Incomplete: Undying Loyalty; Reason, condition requires effecting allies, too much perf cost.",
+    "enchantments": [ { "hit_me_effect": [ { "id": "duck_perk_gain_twice_shy", "hit_self": true } ] } ],
   },
+  // Unported: Undying Loyalty; Reason: Perf cost, may be doable with new scaling enchantments
   {
     "type": "perk",
     "id": "duck_perk_ghost_stealth",
@@ -141,27 +119,21 @@
     "description": "You've gotten pretty good at sneaking up on people. Doesn't help people trust you though.",
     "category": "Perk",
     "enchantments": [
-      {
-        "values": [
-          { "value": "STEALTH", "add": 15 },
-          { "value": "PERSUADE", "add": -10 },
-        ],
-      },
+      { "values": [ { "value": "STEALTH", "add": 15 }, { "value": "PERSUADE", "add": -10 } ] },
     ],
-    "//": "Incomplete: Big Eater; Reason: doesn't make sense for cataclysm.",
   },
+  // Unported: Big Eater; Reason: Doesn't really make sense under restrictions
   {
-    "//1": "This and Tuck and Roll are nearly identical -> thus taken as one",
+    // Combination port of Tuck & Roll along with Catfall
     "type": "perk",
     "id": "duck_perk_catfall",
     "name": "Catfall",
     "description": "You always land on your feet and look graceful when doing it.",
     "category": "Perk",
-    "enchantments": [
-      { "values": [ { "value": "FALL_DAMAGE_MULT", "multiply": -0.4 } ] },
-    ],
-    "//2": "Unported: Grit Your Teeth & Slippery Escape; Reason: Activatable, dont seem that powerful",
+    "enchantments": [ { "values": [ { "value": "FALL_DAMAGE_MULT", "multiply": -0.4 } ] } ],
   },
+  // Unported: Grit Your Teeth; Reason: Activatable, not that powerful, thus not worth the space.
+  // Unported: Slippery Escape; Reason: Activatable, on the inverse this time, may be too broken.
   {
     "type": "perk",
     "id": "duck_perk_perfect_time",
@@ -170,8 +142,8 @@
     "category": "Perk",
     "enchantments": [ { "flags": [ "WATCH", "INTERNAL_ALARMCLOCK" ] } ],
   },
+  // Uncanny Dodge Perk Stuff
   {
-    "//": "Uncanny Dodge perk",
     "type": "SPELL",
     "id": "duck_perk_no_uncanny_dodge",
     "name": { "str": "Uncanny Dodge Preventer" },
@@ -189,9 +161,7 @@
     "desc": [ "You currently cannot evade beyond normalicy" ],
     "max_duration": "30 s",
     "show_in_info": true,
-    "base_enchantments": [
-      { "values": [ { "value": "UNCANNY_DODGE", "add": 20 } ] },
-    ],
+    "base_enchantments": [ { "values": [ { "value": "UNCANNY_DODGE", "add": 20 } ] } ],
   },
   {
     "type": "perk",
@@ -220,9 +190,7 @@
     "name": "The Safety Squint",
     "description": "They told it to you as a joke, but you always knew it was real and now you've figured out how to do it.  With the proper squinting technique, you can safely weld without any external protection.",
     "category": "Perk",
-    "enchantments": [
-      { "fake_items": [ "duck_perk_fake_item_safety_squint" ] },
-    ],
+    "enchantments": [ { "fake_items": [ "duck_perk_fake_item_safety_squint" ] } ],
   },
   {
     "type": "perk",
@@ -252,7 +220,6 @@
         ],
       },
     ],
-    "//": "Unported: Quick recovery & Slippery Escape; Reason: too powerful",
   },
   {
     "type": "perk",
@@ -261,8 +228,8 @@
     "description": "You've always been able to fall asleep within a few minutes of closing your eyes, no matter what else is going on around you.  You have a much easier time falling asleep.",
     "category": "Perk",
     "enchantments": [ { "values": [ { "value": "SLEEPY", "add": 15 } ] } ],
-    "//": "Unported: Running in heels; Reason: hard to justify",
   },
+  // Unported: Running in heels; Reason: Funny, but no suitable mod compat, and not worth the effort
   {
     "type": "perk",
     "id": "duck_perk_early_to_rise",
@@ -274,16 +241,11 @@
     "type": "effect_type",
     "id": "duck_perk_effect_duck_and_weave",
     "name": [ "Ducked and Woven" ],
-    "desc": [
-      "Your movements are chaotic enough that you gain effective dodge and bonus dodges.",
-    ],
+    "desc": [ "Your movements are chaotic enough that you gain effective dodge and bonus dodges." ],
     "max_duration": "5 s",
     "base_enchantments": [
       {
-        "values": [
-          { "value": "SKILL_LEVEL_DODGE", "add": 3 },
-          { "value": "BONUS_DODGE", "add": 1 },
-        ],
+        "values": [ { "value": "SKILL_LEVEL_DODGE", "add": 3 }, { "value": "BONUS_DODGE", "add": 1 } ],
       },
     ],
   },
@@ -307,9 +269,9 @@
         "values": [ { "value": "ARMOR", "multiply": -0.25 } ],
       },
     ],
-    "//1": "Unported: Second Wind; Reason, active effect",
-    "//2": "Unported: Hemophage & The Blood is the Life; Reason: doesn't thematically make sense ( maybe a patchmod? )",
   },
+  // Unported: Second Wind; Reason: Active effect, not as usful here
+  // Hemophage & The Blood is the Life; Reason: Would make more sense with a vampire mod
   {
     "type": "perk",
     "id": "duck_perk_fancy_footwork",
@@ -319,10 +281,7 @@
     "enchantments": [
       {
         "conditions": [ "DUCK_WIELDED_DUELING_SWORDS" ],
-        "values": [
-          { "value": "BONUS_DODGE", "add": 1 },
-          { "value": "FLAT_MOVE_COST", "multiply": -0.05 },
-        ],
+        "values": [ { "value": "BONUS_DODGE", "add": 1 }, { "value": "FLAT_MOVE_COST", "multiply": -0.05 } ],
       },
     ],
   },
@@ -341,10 +300,13 @@
         ],
       },
     ],
-    "//1": "Unported: The three artifact perks; Reason: artifact resonance doesn't exist",
-    "//2": "Unported: Firstest Aid; Reason: Bandages aren't a problem here",
-    "//3": "Unported: Absit Invidia; Reason: Seems broken, maybe a high tier perk for it.",
   },
+  /*
+  Unported:
+  - The artifact perks; Reason: We dont have artifact resonance
+  - Firstest Aid; Reason: You never dont apply successfully, no good way to give the buff
+  - Absit Invidia; Reason: Nullifies an entire class of threat
+  */
   {
     "type": "perk",
     "id": "duck_perk_eating_window",
@@ -390,6 +352,11 @@
     "//1": "Unported: In a Crimson Mist; Reason: too powerful without debuff, debuff impossible",
     "//2": "Unported: Soup for the Soul; Reason: feels too limiting",
   },
+  /*
+  Unported:
+  - In a Crimson Mist; Reason: Cannot have effect targeting certain monster type without much hackery
+  - Soup for the Soul; Reason: Too limited effect, not good anyways
+  */
   {
     "type": "perk",
     "id": "duck_perk_nocturnal",
@@ -405,16 +372,10 @@
           { "value": "SLEEPY", "add": -30 },
         ],
       },
-      {
-        "conditions": [ "DAY" ],
-        "values": [ { "value": "SLEEPY", "add": 100 } ],
-      },
+      { "conditions": [ "DAY" ], "values": [ { "value": "SLEEPY", "add": 100 } ] },
       {
         "conditions": [ "DAY", "OUTSIDE" ],
-        "values": [
-          { "value": "PERCEPTION", "add": -2 },
-          { "value": "FATIGUE", "multiply": 4 },
-        ],
+        "values": [ { "value": "PERCEPTION", "add": -2 }, { "value": "FATIGUE", "multiply": 4 } ],
       },
     ],
   },
@@ -447,61 +408,28 @@
     "name": "Ascetic Empowerment",
     "description": "People talk about getting a high from fasting and for you that's true on a more visceral level.  You gain bonuses to all stats that scale with how hungry, thirsty, and tired you are.",
     "category": "Major Perk",
-    "//1": "Hunger: 0.04 -> 25% == 1 stat",
-    "//2": "Thirst: 0.008 -> 125 == 1 stat, so about parched for max effect",
-    "//3": "Fatigue: 0.01 -> 100 == 1 stat, so about dead tired for max effect",
-    "//4": "Total max effect is 12 stats if you constantly balance that blade",
+    /*
+    Buff explained:
+    Hunger: 0.04 -> 25% == 1 stat
+    Thirst: 0.008 -> 125 == 1 stat, parched ~= max effect
+    Fatigue: 0.01 -> 100 == 1 stat, dead tired ~= max effect
+    Total max effect -> +12 all stats
+    */
     "enchantments": [
       {
         "values": [
-          {
-            "value": "STRENGTH",
-            "add": { "val": "duck_ae_hunger", "per": 0.04 },
-          },
-          {
-            "value": "STRENGTH",
-            "add": { "val": "duck_ae_thirst", "per": 0.008 },
-          },
-          {
-            "value": "STRENGTH",
-            "add": { "val": "duck_ae_fatigue", "per": 0.01 },
-          },
-          {
-            "value": "DEXTERITY",
-            "add": { "val": "duck_ae_hunger", "per": 0.04 },
-          },
-          {
-            "value": "DEXTERITY",
-            "add": { "val": "duck_ae_thirst", "per": 0.008 },
-          },
-          {
-            "value": "DEXTERITY",
-            "add": { "val": "duck_ae_fatigue", "per": 0.01 },
-          },
-          {
-            "value": "INTELLIGENCE",
-            "add": { "val": "duck_ae_hunger", "per": 0.04 },
-          },
-          {
-            "value": "INTELLIGENCE",
-            "add": { "val": "duck_ae_thirst", "per": 0.008 },
-          },
-          {
-            "value": "INTELLIGENCE",
-            "add": { "val": "duck_ae_fatigue", "per": 0.01 },
-          },
-          {
-            "value": "PERCEPTION",
-            "add": { "val": "duck_ae_hunger", "per": 0.04 },
-          },
-          {
-            "value": "PERCEPTION",
-            "add": { "val": "duck_ae_thirst", "per": 0.008 },
-          },
-          {
-            "value": "PERCEPTION",
-            "add": { "val": "duck_ae_fatigue", "per": 0.01 },
-          },
+          { "value": "STRENGTH", "add": { "val": "duck_ae_hunger", "per": 0.04 } },
+          { "value": "STRENGTH", "add": { "val": "duck_ae_thirst", "per": 0.008 } },
+          { "value": "STRENGTH", "add": { "val": "duck_ae_fatigue", "per": 0.01 } },
+          { "value": "DEXTERITY", "add": { "val": "duck_ae_hunger", "per": 0.04 } },
+          { "value": "DEXTERITY", "add": { "val": "duck_ae_thirst", "per": 0.008 } },
+          { "value": "DEXTERITY", "add": { "val": "duck_ae_fatigue", "per": 0.01 } },
+          { "value": "INTELLIGENCE", "add": { "val": "duck_ae_hunger", "per": 0.04 } },
+          { "value": "INTELLIGENCE", "add": { "val": "duck_ae_thirst", "per": 0.008 } },
+          { "value": "INTELLIGENCE", "add": { "val": "duck_ae_fatigue", "per": 0.01 } },
+          { "value": "PERCEPTION", "add": { "val": "duck_ae_hunger", "per": 0.04 } },
+          { "value": "PERCEPTION", "add": { "val": "duck_ae_thirst", "per": 0.008 } },
+          { "value": "PERCEPTION", "add": { "val": "duck_ae_fatigue", "per": 0.01 } },
         ],
       },
     ],
@@ -520,13 +448,14 @@
     ],
     "//1": "Unported: Stormwrought; Reason: Portal storms dont exist",
   },
+  // Unported: Stormwrought; Reason: No portal storms
+  // Closetland Perk Stuff
   {
     "type": "item_action",
     "id": "DUCK_CLOSETLAND",
     "name": "Access Closetland",
   },
   {
-    "//": "Closetland",
     "type": "TOOL",
     "id": "duck_perk_fake_item_closetland",
     "copy-from": "fake_item",
@@ -542,7 +471,8 @@
       "Being here is making you very sleepy. So sleepy that you cant really be productive here.",
     ],
     "permanent": true,
-    "//": "DDA version has you dead if you sleep here, lets just make it pointless to stay here instead.",
+    // Instead of death like the DDA version if you sleep here
+    // Lets just make it pointless to stay here instead.
     "base_enchantments": [
       {
         "values": [
@@ -560,8 +490,11 @@
     "description": "When you were little you remember thinking that your closet was a portal to a secret realm and if you just knew the way to open the path, you could find your way through to another world.  Well, you've found the way.\n\nWhen in a closet (walls or doors on all sides), activate this perk ( see usable things ) to transport you to a secret realm.  Reactivate this perk to transport you back to your entrance point.",
     "category": "Major Perk",
     "enchantments": [ { "fake_items": [ "duck_perk_fake_item_closetland" ] } ],
-    "//1": "Unported: Ewwww de Zombie; Reason: Pheremones already exist, not considered useful",
-    "//2": "Unported: Soothing the Savage Beast; Reason: Pets are already simple enough to get; Requires activate",
-    "//3": "Unported: Hive queen; Reason: Would require a persistent mutation",
   },
+  /*
+  Unported
+  - Ewwww de Zombie; Reason: Pheremones exist for a reason
+  - Soothing the Savage Beast; Reason: Pets are already simple enough, another activate
+  - Hive Queen; Reason: Requires faction edits which is painful
+  */
 ]

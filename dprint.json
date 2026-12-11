@@ -1,0 +1,26 @@
+{
+  "includes": [
+    "**/*.lua",
+    "**/*.{json,jsonc}",
+    "**/*.md",
+  ],
+  "excludes": [
+    "**/lua_annotations.lua",
+  ],
+  "stylua": {
+    "associations": [ "**/*.lua" ],
+    "collapseSimpleStatement": "Always",
+  },
+  "DuckBNJson": {
+    "associations": [ "**/*.{json,jsonc}" ],
+  },
+  "markdown": {
+    "lineWidth": 100,
+    "textWrap": "maintain",
+  },
+  "plugins": [
+    "https://plugins.dprint.dev/markdown-0.20.0.wasm",
+    "https://plugins.dprint.dev/RubixDev/stylua-v0.2.1.wasm",
+    "https://github.com/WishDuck/dprint-plugin-bn-json/releases/download/v0.6.0/plugin.wasm@8b11e1df33bee163ef15a9690c2f4384f11b873f89c5ccdf29c3669cca9bd166",
+  ],
+}
