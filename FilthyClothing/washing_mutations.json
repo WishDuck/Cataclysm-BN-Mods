@@ -6,11 +6,7 @@
     "points": -1,
     "starting_trait": true,
     "description": "You absolutely hate putting filthy clothes on yourself, especially from zombies' corpses.",
-    "mut_enchantments": [
-      {
-        "values": [ { "value": "DUCK_CLOTHING_MORALE_DIRTY", "multiply": 4 } ],
-      },
-    ],
+    "mut_enchantments": [ { "values": [ { "value": "DUCK_CLOTHING_MORALE_DIRTY", "multiply": 4 } ] } ],
   },
   {
     "type": "mutation",

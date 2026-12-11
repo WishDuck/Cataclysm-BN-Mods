@@ -13,9 +13,7 @@
     "name": "Eagle Eyes",
     "description": "Your sharp gazes misses little. +25% to unenhanced sight range",
     "category": "Perk",
-    "enchantments": [
-      { "values": [ { "value": "SIGHT_RANGE", "multiply": 0.25 } ] },
-    ],
+    "enchantments": [ { "values": [ { "value": "SIGHT_RANGE", "multiply": 0.25 } ] } ],
   },
   // Unported: Percussive Entry; Reason: Lack of smash hooks
   {
@@ -26,10 +24,7 @@
     "category": "Perk",
     "enchantments": [
       {
-        "values": [
-          { "value": "ARMOR_BASH", "add": -2 },
-          { "value": "BLISTER_COUNT", "add": -5 },
-        ],
+        "values": [ { "value": "ARMOR_BASH", "add": -2 }, { "value": "BLISTER_COUNT", "add": -5 } ],
       },
     ],
   },
@@ -42,9 +37,7 @@
     "id": "duck_perk_effect_bellringer",
     "name": [ "Rung a Bell" ],
     "desc": [ "You just rung a bell, lets ring it harder next time." ],
-    "base_enchantments": [
-      { "values": [ { "value": "MELEE_DAMAGE_BASH", "multiply": 0.33 } ] },
-    ],
+    "base_enchantments": [ { "values": [ { "value": "MELEE_DAMAGE_BASH", "multiply": 0.33 } ] } ],
   },
   {
     "type": "perk",
@@ -85,13 +78,7 @@
     "name": "Vengeful",
     "description": "Oh, they're not getting away with THAT.  You do +15% damage for two turns after you're hit.",
     "category": "Perk",
-    "enchantments": [
-      {
-        "hit_me_effect": [
-          { "id": "duck_perk_gain_effect_vengeful", "hit_self": true },
-        ],
-      },
-    ],
+    "enchantments": [ { "hit_me_effect": [ { "id": "duck_perk_gain_effect_vengeful", "hit_self": true } ] } ],
   },
   // Twice Shy Perk Stuff
   {
@@ -109,15 +96,10 @@
     "type": "effect_type",
     "id": "duck_perk_effect_twice_shy",
     "name": [ "Twice Shy" ],
-    "desc": [
-      "That first time really smarts.  +2 effective dodge, +1 dodge attempt.",
-    ],
+    "desc": [ "That first time really smarts.  +2 effective dodge, +1 dodge attempt." ],
     "base_enchantments": [
       {
-        "values": [
-          { "value": "BONUS_DODGE", "add": 1 },
-          { "value": "SKILL_LEVEL_DODGE", "add": 2 },
-        ],
+        "values": [ { "value": "BONUS_DODGE", "add": 1 }, { "value": "SKILL_LEVEL_DODGE", "add": 2 } ],
       },
     ],
   },
@@ -127,13 +109,7 @@
     "name": "Twice Shy",
     "description": "Pain is really painful; best to avoid it.  For five turns after you are hit, you gain +1 bonus dodge and +2 dodge skill.",
     "category": "Perk",
-    "enchantments": [
-      {
-        "hit_me_effect": [
-          { "id": "duck_perk_gain_twice_shy", "hit_self": true },
-        ],
-      },
-    ],
+    "enchantments": [ { "hit_me_effect": [ { "id": "duck_perk_gain_twice_shy", "hit_self": true } ] } ],
   },
   // Unported: Undying Loyalty; Reason: Perf cost, may be doable with new scaling enchantments
   {
@@ -143,12 +119,7 @@
     "description": "You've gotten pretty good at sneaking up on people. Doesn't help people trust you though.",
     "category": "Perk",
     "enchantments": [
-      {
-        "values": [
-          { "value": "STEALTH", "add": 15 },
-          { "value": "PERSUADE", "add": -10 },
-        ],
-      },
+      { "values": [ { "value": "STEALTH", "add": 15 }, { "value": "PERSUADE", "add": -10 } ] },
     ],
   },
   // Unported: Big Eater; Reason: Doesn't really make sense under restrictions
@@ -159,9 +130,7 @@
     "name": "Catfall",
     "description": "You always land on your feet and look graceful when doing it.",
     "category": "Perk",
-    "enchantments": [
-      { "values": [ { "value": "FALL_DAMAGE_MULT", "multiply": -0.4 } ] },
-    ],
+    "enchantments": [ { "values": [ { "value": "FALL_DAMAGE_MULT", "multiply": -0.4 } ] } ],
   },
   // Unported: Grit Your Teeth; Reason: Activatable, not that powerful, thus not worth the space.
   // Unported: Slippery Escape; Reason: Activatable, on the inverse this time, may be too broken.
@@ -192,9 +161,7 @@
     "desc": [ "You currently cannot evade beyond normalicy" ],
     "max_duration": "30 s",
     "show_in_info": true,
-    "base_enchantments": [
-      { "values": [ { "value": "UNCANNY_DODGE", "add": 20 } ] },
-    ],
+    "base_enchantments": [ { "values": [ { "value": "UNCANNY_DODGE", "add": 20 } ] } ],
   },
   {
     "type": "perk",
@@ -223,9 +190,7 @@
     "name": "The Safety Squint",
     "description": "They told it to you as a joke, but you always knew it was real and now you've figured out how to do it.  With the proper squinting technique, you can safely weld without any external protection.",
     "category": "Perk",
-    "enchantments": [
-      { "fake_items": [ "duck_perk_fake_item_safety_squint" ] },
-    ],
+    "enchantments": [ { "fake_items": [ "duck_perk_fake_item_safety_squint" ] } ],
   },
   {
     "type": "perk",
@@ -276,16 +241,11 @@
     "type": "effect_type",
     "id": "duck_perk_effect_duck_and_weave",
     "name": [ "Ducked and Woven" ],
-    "desc": [
-      "Your movements are chaotic enough that you gain effective dodge and bonus dodges.",
-    ],
+    "desc": [ "Your movements are chaotic enough that you gain effective dodge and bonus dodges." ],
     "max_duration": "5 s",
     "base_enchantments": [
       {
-        "values": [
-          { "value": "SKILL_LEVEL_DODGE", "add": 3 },
-          { "value": "BONUS_DODGE", "add": 1 },
-        ],
+        "values": [ { "value": "SKILL_LEVEL_DODGE", "add": 3 }, { "value": "BONUS_DODGE", "add": 1 } ],
       },
     ],
   },
@@ -321,10 +281,7 @@
     "enchantments": [
       {
         "conditions": [ "DUCK_WIELDED_DUELING_SWORDS" ],
-        "values": [
-          { "value": "BONUS_DODGE", "add": 1 },
-          { "value": "FLAT_MOVE_COST", "multiply": -0.05 },
-        ],
+        "values": [ { "value": "BONUS_DODGE", "add": 1 }, { "value": "FLAT_MOVE_COST", "multiply": -0.05 } ],
       },
     ],
   },
@@ -415,16 +372,10 @@
           { "value": "SLEEPY", "add": -30 },
         ],
       },
-      {
-        "conditions": [ "DAY" ],
-        "values": [ { "value": "SLEEPY", "add": 100 } ],
-      },
+      { "conditions": [ "DAY" ], "values": [ { "value": "SLEEPY", "add": 100 } ] },
       {
         "conditions": [ "DAY", "OUTSIDE" ],
-        "values": [
-          { "value": "PERCEPTION", "add": -2 },
-          { "value": "FATIGUE", "multiply": 4 },
-        ],
+        "values": [ { "value": "PERCEPTION", "add": -2 }, { "value": "FATIGUE", "multiply": 4 } ],
       },
     ],
   },
@@ -467,54 +418,18 @@
     "enchantments": [
       {
         "values": [
-          {
-            "value": "STRENGTH",
-            "add": { "val": "duck_ae_hunger", "per": 0.04 },
-          },
-          {
-            "value": "STRENGTH",
-            "add": { "val": "duck_ae_thirst", "per": 0.008 },
-          },
-          {
-            "value": "STRENGTH",
-            "add": { "val": "duck_ae_fatigue", "per": 0.01 },
-          },
-          {
-            "value": "DEXTERITY",
-            "add": { "val": "duck_ae_hunger", "per": 0.04 },
-          },
-          {
-            "value": "DEXTERITY",
-            "add": { "val": "duck_ae_thirst", "per": 0.008 },
-          },
-          {
-            "value": "DEXTERITY",
-            "add": { "val": "duck_ae_fatigue", "per": 0.01 },
-          },
-          {
-            "value": "INTELLIGENCE",
-            "add": { "val": "duck_ae_hunger", "per": 0.04 },
-          },
-          {
-            "value": "INTELLIGENCE",
-            "add": { "val": "duck_ae_thirst", "per": 0.008 },
-          },
-          {
-            "value": "INTELLIGENCE",
-            "add": { "val": "duck_ae_fatigue", "per": 0.01 },
-          },
-          {
-            "value": "PERCEPTION",
-            "add": { "val": "duck_ae_hunger", "per": 0.04 },
-          },
-          {
-            "value": "PERCEPTION",
-            "add": { "val": "duck_ae_thirst", "per": 0.008 },
-          },
-          {
-            "value": "PERCEPTION",
-            "add": { "val": "duck_ae_fatigue", "per": 0.01 },
-          },
+          { "value": "STRENGTH", "add": { "val": "duck_ae_hunger", "per": 0.04 } },
+          { "value": "STRENGTH", "add": { "val": "duck_ae_thirst", "per": 0.008 } },
+          { "value": "STRENGTH", "add": { "val": "duck_ae_fatigue", "per": 0.01 } },
+          { "value": "DEXTERITY", "add": { "val": "duck_ae_hunger", "per": 0.04 } },
+          { "value": "DEXTERITY", "add": { "val": "duck_ae_thirst", "per": 0.008 } },
+          { "value": "DEXTERITY", "add": { "val": "duck_ae_fatigue", "per": 0.01 } },
+          { "value": "INTELLIGENCE", "add": { "val": "duck_ae_hunger", "per": 0.04 } },
+          { "value": "INTELLIGENCE", "add": { "val": "duck_ae_thirst", "per": 0.008 } },
+          { "value": "INTELLIGENCE", "add": { "val": "duck_ae_fatigue", "per": 0.01 } },
+          { "value": "PERCEPTION", "add": { "val": "duck_ae_hunger", "per": 0.04 } },
+          { "value": "PERCEPTION", "add": { "val": "duck_ae_thirst", "per": 0.008 } },
+          { "value": "PERCEPTION", "add": { "val": "duck_ae_fatigue", "per": 0.01 } },
         ],
       },
     ],

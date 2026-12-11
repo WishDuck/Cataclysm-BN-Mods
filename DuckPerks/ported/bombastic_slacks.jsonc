@@ -38,9 +38,7 @@
     "name": "Built Tough",
     "description": "You're like a walking tank!  Take 5% less damage from all sources.",
     "category": "Perk",
-    "enchantments": [
-      { "values": [ { "value": "ARMOR", "multiply": -0.05 } ] },
-    ],
+    "enchantments": [ { "values": [ { "value": "ARMOR", "multiply": -0.05 } ] } ],
   },
   // Unported: Hauler; Reason: Not intresting nor useful
   {
@@ -49,9 +47,7 @@
     "name": "Vacationer",
     "description": "Every day in the apocalypse is just like the beach.  You are more comfortable in cold and warm weather.",
     "category": "Perk",
-    "enchantments": [
-      { "values": [ { "value": "CLIMATE_CONTROL", "add": 250 } ] },
-    ],
+    "enchantments": [ { "values": [ { "value": "CLIMATE_CONTROL", "add": 250 } ] } ],
   },
   // Unported: Thick Skull; Reason: Not intresting nor useful
   {
@@ -92,9 +88,7 @@
     "name": "Hobbyist",
     "description": "No work, no social obligations, lots of time to focus on your hobbies.  You feel like you've been picking up skills faster recently.",
     "category": "Perk",
-    "enchantments": [
-      { "values": [ { "value": "EFFECTIVE_FOCUS", "add": 10 } ] },
-    ],
+    "enchantments": [ { "values": [ { "value": "EFFECTIVE_FOCUS", "add": 10 } ] } ],
   },
   // Unported: Recycler; Reason: Overly high complexity ( mod compat? ), little to no reward
   {
@@ -103,9 +97,7 @@
     "name": "Safety Net",
     "description": "You've always felt like someone was looking out for you upstairs.  Sometimes bullets just dont hit you somehow...",
     "category": "Perk",
-    "enchantments": [
-      { "values": [ { "value": "FORCEFIELD_BULLET", "add": 5 } ] },
-    ],
+    "enchantments": [ { "values": [ { "value": "FORCEFIELD_BULLET", "add": 5 } ] } ],
   },
   // Unported: Lucky Dodge; Reason: No different then an extended safety net which was considered too broken
   {

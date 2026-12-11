@@ -3,7 +3,7 @@
     "id": "FILTHY",
     "type": "json_flag",
     "info": "This clothing is <bad>filthy</bad> and is <info>very unpleasant to wear</info>.",
-    "context": [],
+    "context": [  ],
     "craft_inherit": true,
     "disassemble_inherit": true,
     "blocks_crafting": true,
@@ -15,7 +15,7 @@
     "id": "CLEAN",
     "type": "json_flag",
     "info": "This clothing is <good>refreshingly clean</good> and is <info>pleasant to wear</info>.",
-    "context": [],
+    "context": [  ],
     "tag": "(clean)",
   },
 ]
