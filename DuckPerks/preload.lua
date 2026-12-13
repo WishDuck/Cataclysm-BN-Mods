@@ -24,13 +24,9 @@ gapi.add_on_every_x_hook(TimeDuration.from_minutes(30), function(...)
   mod.char_val.stylish_update()
 end)
 
-game.add_hook("on_character_wield", function(params)
-  if params.who:is_avatar() then mod.ench_cond.weapon_category_update() end
-end)
+game.add_hook("on_character_wield", function(params) mod.ench_cond.weapon_category_update(params.who, params.item) end)
 
-game.add_hook("on_character_unwield", function(params)
-  if params.who:is_avatar() then mod.ench_cond.weapon_category_clear() end
-end)
+game.add_hook("on_character_unwield", function(params) mod.ench_cond.weapon_category_clear(params.who, params.item) end)
 
 game.add_hook("on_character_try_consume", function(...) return mod.on_character_try_consume(...) end)
 game.add_hook("on_character_wake_up", function(...) return mod.on_character_wake_up(...) end)
