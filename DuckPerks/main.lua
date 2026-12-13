@@ -304,12 +304,6 @@ local waning_phases = { MoonPhase.MOON_WANING_CRESCENT, MoonPhase.MOON_HALF_MOON
 mod.ench_cond.add_multi_moon_phase_condition("duck_moon_phase_waxing", waxing_phases)
 mod.ench_cond.add_multi_moon_phase_condition("duck_moon_phase_waning", waning_phases)
 
--- Wielded Conditions
-mod.ench_cond.add_weapon_cat_condition("duck_wielded_shotgun", "SHOTGUNS")
-mod.ench_cond.add_weapon_cat_condition("duck_wielded_pistol", "PISTOLS")
-mod.ench_cond.add_weapon_cat_condition("duck_wielded_dueling_swords", "DUELING_SWORDS")
-mod.ench_cond.add_weapon_cat_condition("duck_wielded_none", "NONE")
-
 -- Misc Conditions
 mod.ench_cond.init_sleepy_condition()
 mod.ench_cond.init_near_elec_condition()
