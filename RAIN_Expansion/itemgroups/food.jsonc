@@ -1,0 +1,190 @@
+[
+  {
+    "type": "item_group",
+    "id": "duck_rain_food_nonperishable",
+    "subtype": "distribution",
+    "items": [
+      { "group": "duck_rain_food_fruit_irradiated", "prob": 30, "count": [ 2, 4 ] },
+      { "group": "duck_rain_food_nuts", "prob": 15, "count": [ 2, 3 ] },
+      { "group": "MRE", "prob": 20 },
+      { "group": "dry_goods", "prob": 10, "count": [ 2, 4 ] },
+      {
+        "item": "fish_pickled",
+        "prob": 5,
+        "charges": 12,
+        "container-item": "jar_3l_glass_sealed",
+      },
+      {
+        "item": "meat_canned",
+        "prob": 5,
+        "charges": 12,
+        "container-item": "jar_3l_glass_sealed",
+      },
+      {
+        "item": "potted_meat",
+        "prob": 5,
+        "charges": 12,
+        "container-item": "jar_3l_glass_sealed",
+      },
+    ],
+  },
+  {
+    "type": "item_group",
+    "id": "duck_rain_food_nuts",
+    "subtype": "collection",
+    "items": [
+      { "item": "almond", "prob": 20, "charges": 10, "container-item": "bag_zipper" },
+      { "item": "pecan", "prob": 20, "charges": 10, "container-item": "bag_zipper" },
+      { "item": "cashews", "prob": 20, "charges": 10, "container-item": "bag_zipper" },
+      { "item": "pistachio", "prob": 20, "charges": 10, "container-item": "bag_zipper" },
+      { "item": "peanut", "prob": 20, "charges": 10, "container-item": "bag_zipper" },
+    ],
+  },
+  {
+    "type": "item_group",
+    "id": "duck_rain_food_fruit_irradiated",
+    "subtype": "collection",
+    // Calories should be ~180 in fruit
+    // Anything that is not single comes in a zipper bag
+    "items": [
+      { "item": "irradiated_apple", "prob": 20, "charges": 2, "container-item": "bag_zipper" },
+      {
+        "item": "irradiated_orange",
+        "prob": 10,
+        "charges": 3,
+        "container-item": "bag_zipper",
+      },
+      // Bananas come in an integrated system to remain in bunches...
+      { "item": "irradiated_banana", "prob": 20, "charges": 2 },
+      {
+        "item": "irradiated_pear",
+        "prob": 20,
+        "charges": 2,
+        "container-item": "bag_zipper",
+      },
+      {
+        "item": "irradiated_cherries",
+        "prob": 15,
+        "charges": 2,
+        "container-item": "bag_zipper",
+      },
+      {
+        "item": "irradiated_plums",
+        "prob": 15,
+        "charges": 5,
+        "container-item": "bag_zipper",
+      },
+      // Grapes, even though they are singular items, come in bags
+      { "item": "irradiated_grapes", "prob": 25, "container-item": "bag_zipper" },
+      {
+        "item": "irradiated_cranberries",
+        "prob": 20,
+        "charges": 3,
+        "container-item": "bag_zipper",
+      },
+      {
+        "item": "irradiated_raspberries",
+        "prob": 20,
+        "charges": 3,
+        "container-item": "bag_zipper",
+      },
+      {
+        "item": "irradiated_blackberries",
+        "prob": 20,
+        "charges": 3,
+        "container-item": "bag_zipper",
+      },
+      {
+        "item": "irradiated_blueberries",
+        "prob": 20,
+        "charges": 3,
+        "container-item": "bag_zipper",
+      },
+      {
+        "item": "irradiated_strawberries",
+        "prob": 20,
+        "charges": 5,
+        "container-item": "bag_zipper",
+      },
+    ],
+  },
+  {
+    "type": "item_group",
+    "id": "duck_rain_food_frozen",
+    "subtype": "collection",
+    // Frozen fruit for the purposes of going on icecream
+    "items": [
+      { "group": "duck_rain_food_frozen_dessert", "prob": 100 },
+      { "group": "duck_rain_food_fruit", "prob": 100 },
+    ],
+  },
+  {
+    "type": "item_group",
+    "id": "duck_rain_food_frozen_dessert",
+    "subtype": "collection",
+    // Ice cream and other frozen desserts if there were any
+    "items": [
+      { "item": "icecream", "prob": 20, "charges": 2 },
+      { "item": "icecream_fruit", "prob": 20, "charges": 2 },
+      { "item": "icecream_sorbet", "prob": 20, "charges": 2 },
+      { "item": "icecream_gelato", "prob": 20, "charges": 2 },
+      { "item": "icecream_yogurt", "prob": 20, "charges": 2 },
+    ],
+  },
+  {
+    "type": "item_group",
+    "id": "duck_rain_food_fruit",
+    "subtype": "collection",
+    // Calories should be ~180 in fruit
+    // Anything that is not single comes in a zipper bag
+    "items": [
+      { "item": "apple", "prob": 20, "charges": 2, "container-item": "bag_zipper" },
+      { "item": "orange", "prob": 10, "charges": 3, "container-item": "bag_zipper" },
+      // Bananas come in an integrated system to remain in bunches...
+      { "item": "banana", "prob": 20, "charges": 2 },
+      { "item": "pear", "prob": 20, "charges": 2, "container-item": "bag_zipper" },
+      { "item": "cherries", "prob": 15, "charges": 2, "container-item": "bag_zipper" },
+      { "item": "plums", "prob": 15, "charges": 5, "container-item": "bag_zipper" },
+      { "item": "grapes", "prob": 25, "container-item": "bag_zipper" },
+      {
+        "item": "cranberries",
+        "prob": 20,
+        "charges": 3,
+        "container-item": "bag_zipper",
+      },
+      {
+        "item": "raspberries",
+        "prob": 20,
+        "charges": 3,
+        "container-item": "bag_zipper",
+      },
+      {
+        "item": "blackberries",
+        "prob": 20,
+        "charges": 3,
+        "container-item": "bag_zipper",
+      },
+      {
+        "item": "blueberries",
+        "prob": 20,
+        "charges": 3,
+        "container-item": "bag_zipper",
+      },
+      {
+        "item": "strawberries",
+        "prob": 20,
+        "charges": 5,
+        "container-item": "bag_zipper",
+      },
+    ],
+  },
+  {
+    "type": "item_group",
+    "id": "duck_rain_food_fridge",
+    "subtype": "collection",
+    "entries": [
+      { "group": "SUS_fridge", "prob": 80 },
+      { "group": "duck_rain_food_fruit_irradiated", "prob": 100, "count": [ 1, 6 ] },
+    ],
+  },
+]

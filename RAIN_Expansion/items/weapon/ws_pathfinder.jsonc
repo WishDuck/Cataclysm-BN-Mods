@@ -1,0 +1,53 @@
+[
+  {
+    "id": "duck_ws_pathfinder_spear",
+    "type": "TOOL",
+    "category": "weapons",
+    "weapon_category": [ "SPEARS" ],
+    "name": { "str": "Crystalline Trident" },
+    "description": "An alien weapon, a trident with a crystal for the center spear.  Detailed runes adorn the shaft, and the crystal is covered in runes.  The crystal seems fragile at first, but perhaps nothing is meant to reach it...",
+    "color": "dark_gray",
+    "material": [ "wood", "duck_ws_crystal" ],
+    "weight": "900 g",
+    "volume": "2 L",
+    "price": "1 kUSD",
+    "price_postapoc": "200 USD",
+    "attacks": [
+      {
+        // Use A_ prefix to force this one to be default
+        "id": "A_MELEE",
+        "to_hit": 2,
+        "max_range": 2,
+        "damage": {
+          "values": [
+            { "damage_type": "cut", "amount": 10 },
+            { "damage_type": "stab", "amount": 15 },
+            { "damage_type": "electric", "amount": 10, "armor_multiplier": 0.5 },
+          ],
+        },
+      },
+      {
+        // Projections are less accurate, but can hit at any range
+        // Dyanmic enchantments will improve this range in the future.
+        "id": "PROJECTION",
+        "to_hit": 1,
+        "damage": {
+          "values": [
+            { "damage_type": "electric", "amount": 5, "armor_multiplier": 0.25 },
+            { "damage_type": "light", "amount": 5 },
+          ],
+        },
+      },
+    ],
+    "relic_data": {
+      "passive_effects": [
+        {
+          "conditions": [ "WIELD" ],
+          "values": [ { "value": "DEXTERITY", "add": 4 }, { "value": "SPEED", "add": 30 } ],
+        },
+      ],
+    },
+    "symbol": ";",
+    "flags": [ "SPEAR", "REACH_ATTACK", "DURABLE_MELEE", "SHEATH_SPEAR", "NONCONDUCTIVE" ],
+  },
+]

@@ -1,0 +1,158 @@
+[
+  // Supplies mechanic
+  // This is basically the overarching group for supplies to build a vehicle
+  // It does not include anything required to make the parts
+  {
+    "type": "item_group",
+    "id": "duck_rain_supplies_mechanic",
+    "subtype": "distribution",
+    "entries": [
+      { "group": "duck_rain_mechanic_tools", "prob": 4 },
+      { "group": "duck_rain_carbon_parts", "prob": 20 },
+      { "group": "duck_rain_wheels", "prob": 10 },
+      { "group": "duck_rain_engines", "prob": 5 },
+      { "group": "duck_rain_veh_misc", "prob": 10 },
+    ],
+  },
+  // Misc usable tools or things to place on the vehicle
+  {
+    "type": "item_group",
+    "id": "duck_rain_mechanic_tools",
+    "subtype": "distribution",
+    "entries": [
+      { "item": "v_airjack_item", "prob": 1 },
+      { "item": "jumper_cable_heavy", "prob": 1 },
+      { "item": "weldrig", "prob": 1 },
+    ],
+  },
+  // Frames wings and such; Things that will be needed in bulk
+  {
+    "type": "item_group",
+    "id": "duck_rain_carbon_parts",
+    "subtype": "distribution",
+    "entries": [
+      { "item": "frame_carbon", "prob": 20, "count": [ 2, 4 ] },
+      { "item": "duck_rain_wing_carbon_solar", "prob": 10, "count": [ 2, 4 ] },
+    ],
+  },
+  // Gives a set of wheels for a vehicle
+  // Use offroad parts only
+  // TODO: Add some lightweight armored alternatives
+  {
+    "type": "item_group",
+    "id": "duck_rain_wheels",
+    "subtype": "distribution",
+    "entries": [
+      { "item": "wheel_motorbike_or", "prob": 20, "count": 2 },
+      { "item": "wheel_wide_or", "prob": 10, "count": 4 },
+    ],
+  },
+  // Gives an engine and an alternator ( or equal ) as they should be paired
+  {
+    "type": "item_group",
+    "id": "duck_rain_engines",
+    "subtype": "collection",
+    "entries": [
+      { "group": "duck_rain_veh_engine", "prob": 100 },
+      { "group": "duck_rain_veh_alternator", "prob": 100 },
+    ],
+  },
+  // Engines to choose from
+  // Is either electric or a R.A.I.N. specific engine in all cases
+  {
+    "type": "item_group",
+    "id": "duck_rain_veh_engine",
+    "subtype": "distribution",
+    "entries": [
+      { "item": "duck_rain_hydrogen_engine_small", "prob": 20 },
+      // Motor == electric engine
+      { "item": "motor_large", "prob": 20 },
+      { "item": "motor_enhanced", "prob": 10 },
+      { "item": "motor_super", "prob": 5 },
+      { "item": "motor", "prob": 10 },
+    ],
+  },
+  // Alternators, leans towards overly powerful ones, but can spawn every usable class
+  {
+    "type": "item_group",
+    "id": "duck_rain_veh_alternator",
+    "subtype": "distribution",
+    "entries": [
+      // Technically not an alternator, but does the job
+      { "item": "hydrogen_cell", "prob": 5 },
+      { "item": "alternator_truck", "prob": 20 },
+      { "item": "alternator_car", "prob": 10 },
+      { "item": "alternator_motorbike", "prob": 10 },
+    ],
+  },
+  // Misc things, what you would expect to find one or very few of on a vehicle
+  {
+    "type": "item_group",
+    "id": "duck_rain_veh_misc",
+    "subtype": "distribution",
+    "entries": [
+      { "item": "reinforced_glass_sheet", "prob": 8, "count": [ 2, 4 ] },
+      { "item": "recharge_station", "prob": 4 },
+      { "item": "headlight_reinforced", "prob": 6 },
+      { "item": "vehicle_controls", "prob": 4 },
+      { "item": "duck_rain_propeller_carbon", "prob": 2 },
+    ],
+  },
+  // Supplies Carbon
+  // This is supplies for producing carbon fiber things
+  // Including carbon fiber itself
+  // The junk plastic is intended; It's a cheap way for labs to get plastic for CF
+  {
+    "type": "item_group",
+    "id": "duck_rain_supplies_carbon",
+    "subtype": "distribution",
+    "entries": [
+      { "item": "carbon_fiber_filament", "count": [ 100, 400 ], "prob": 10 },
+      { "group": "duck_rain_plastic_trash", "prob": 5 },
+    ],
+  },
+  // Plastic trash for making into carbon fiber
+  {
+    "type": "item_group",
+    "id": "duck_rain_plastic_trash",
+    "subtype": "collection",
+    "entries": [
+      { "item": "plastic_shopping_bag", "count": [ 3, 5 ], "prob": 10 },
+      { "item": "bottle_plastic", "count": [ 4, 6 ], "prob": 10 },
+      { "item": "plastic_sheet", "count": [ 1, 2 ], "prob": 5 },
+      { "item": "jug_plastic", "count": [ 3, 5 ], "prob": 10 },
+      { "item": "plastic_bucket", "count": [ 3, 5 ], "prob": 10 },
+      { "item": "bag_plastic", "count": [ 3, 5 ], "prob": 20 },
+      { "item": "plastic_chunk", "count": [ 10, 20 ], "prob": 30 },
+      { "item": "plastic_scrap", "count": [ 20, 50 ], "prob": 30 },
+      { "item": "mold_plastic", "prob": 100 },
+    ],
+  },
+  // Supplies Solar
+  // Basically parts that can be used to make solar stuff
+  // TODO: Add the liquid? coating that the carbon fiber solar parts use
+  {
+    "type": "item_group",
+    "id": "duck_rain_supplies_solar",
+    "subtype": "collection",
+    "entries": [
+      { "item": "solar_cell", "count": [ 10, 20 ], "prob": 20 },
+      { "item": "solar_panel", "prob": 10 },
+      { "item": "solar_panel_v2", "prob": 5 },
+      { "item": "solar_panel_v3", "prob": 2 },
+    ],
+  },
+  // Hydroponics supplies
+  {
+    "type": "item_group",
+    "id": "duck_rain_supplies_hydroponics_seed",
+    "subtype": "distribution",
+    "items": [
+      { "item": "seed_cranberries", "prob": 20 },
+      { "item": "seed_raspberries", "prob": 20 },
+      { "item": "seed_blackberries", "prob": 20 },
+      { "item": "seed_blueberries", "prob": 20 },
+      { "item": "seed_strawberries", "prob": 20 },
+    ],
+  },
+]

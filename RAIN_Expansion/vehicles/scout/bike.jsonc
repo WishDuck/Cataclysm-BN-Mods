@@ -1,0 +1,52 @@
+[
+  {
+    "type": "vehicle",
+    "id": "duck_rain_scout_bike_electric",
+    "name": "R.A.I.N. Electric Scout Bike",
+    "blueprint": [ "wSW" ],
+    "blueprint_origin": { "x": 1, "y": 0 },
+    "palette": {
+      "w": [
+        "frame_carbon_vertical",
+        "wheel_mount_light_steerable",
+        "wheel_motorbike_or_rear",
+        "medium_storage_battery",
+      ],
+      "W": [
+        "frame_carbon_vertical",
+        "wheel_mount_light_steerable",
+        "wheel_motorbike_or",
+        "medium_storage_battery",
+      ],
+      "S": [
+        "frame_carbon_vertical",
+        "saddle_motor",
+        "controls",
+        "engine_electric",
+        "alternator_motorbike",
+      ],
+    },
+  },
+  {
+    "type": "vehicle",
+    "id": "duck_rain_scout_bike_hydrogen",
+    "name": "R.A.I.N. Hydrogen Scout Bike",
+    "blueprint": [ "wSW" ],
+    "blueprint_origin": { "x": 1, "y": 0 },
+    "palette": {
+      "w": [
+        "frame_carbon_vertical",
+        "wheel_mount_light_steerable",
+        "wheel_motorbike_or_rear",
+        { "part": "duck_rain_compressed_hydrogen_tank", "fuel": "c_hydrogen_gas" },
+      ],
+      "W": [
+        "frame_carbon_vertical",
+        "wheel_mount_light_steerable",
+        "wheel_motorbike_or",
+        { "part": "duck_rain_compressed_hydrogen_tank", "fuel": "c_hydrogen_gas" },
+      ],
+      "S": [ "frame_carbon_vertical", "saddle_motor", "controls", "duck_rain_hydrogen_engine_small" ],
+    },
+  },
+]

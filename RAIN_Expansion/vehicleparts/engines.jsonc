@@ -1,4 +1,5 @@
 [
+  // Hydrogen Engines
   {
     "abstract": "duck_rain_engine_hydrogen",
     "type": "vehicle_part",
@@ -39,4 +40,6 @@
       },
     },
   },
+  // TODO: Lamp Oil Engines?
+  // Something along those lines sound good
 ]

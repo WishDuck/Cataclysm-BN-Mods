@@ -1,0 +1,22 @@
+[
+  {
+    "type": "material",
+    "id": "duck_ws_crystal",
+    "name": "Unknown Cystal",
+    "density": 16,
+    "specific_heat_liquid": 0.68,
+    "specific_heat_solid": 0.68,
+    "latent_heat": 5200,
+    "reinforces": true,
+    "bash_resist": 16,
+    "cut_resist": 24,
+    "bullet_resist": 20,
+    "acid_resist": 10,
+    "fire_resist": 4,
+    "elec_resist": 4,
+    "chip_resist": 100,
+    "dmg_adj": [ "marked", "chipped", "cracked", "shattered" ],
+    "bash_dmg_verb": "chipped",
+    "cut_dmg_verb": "scratched",
+  },
+]

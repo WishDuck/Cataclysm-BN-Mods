@@ -1,0 +1,94 @@
+[
+  // Amenities rooms
+  // 
+  {
+    "type": "mapgen",
+    "method": "json",
+    "nested_mapgen_id": "duck_rain_townbase_amenity",
+    "object": {
+      "mapgensize": [ 7, 7 ],
+      "rows": [
+        " j j j ",
+        "       ",
+        " g g g ",
+        "       ",
+        " j j j ",
+        "       ",
+        "       ",
+      ],
+      "furniture": { "j": "f_treadmill", "g": "f_exercise" },
+      "place_monster": [ { "group": "GROUP_DUCK_RAIN_SCOUT", "x": [ 0, 6 ], "y": [ 0, 6 ], "repeat": [ 2, 6 ] } ],
+    },
+  },
+  {
+    "//": "library",
+    "type": "mapgen",
+    "method": "json",
+    "nested_mapgen_id": "duck_rain_townbase_amenity",
+    "object": {
+      "mapgensize": [ 7, 7 ],
+      "rows": [
+        "bbbbbbb",
+        "       ",
+        "bbb bbb",
+        " C   C ",
+        "TTT TTT",
+        " C   C ",
+        "       ",
+      ],
+      "furniture": { "b": "f_bookcase", "C": "f_chair", "T": "f_table" },
+      "items": {
+        "h": { "item": "coat_lab", "chance": 5 },
+        "b": { "item": "lab_bookshelves", "chance": 50, "repeat": 6 },
+        "T": { "item": "lab_bookshelves", "chance": 50 },
+      },
+      "place_monster": [ { "group": "GROUP_DUCK_RAIN_SCOUT", "x": [ 0, 6 ], "y": [ 0, 6 ], "repeat": [ 2, 6 ] } ],
+    },
+  },
+  {
+    "type": "mapgen",
+    "method": "json",
+    "nested_mapgen_id": "duck_rain_townbase_amenity",
+    "object": {
+      "mapgensize": [ 7, 7 ],
+      "rows": [
+        "=======",
+        "=~~~~~=",
+        "=~~~~~=",
+        "=~~~~~=",
+        "=~~~~~=",
+        "=~~~~~=",
+        "=======",
+      ],
+      "terrain": { "=": "t_linoleum_gray", "~": "t_water_pool" },
+      "items": { "=": { "item": "pool_side", "chance": 10 } },
+      "place_monster": [ { "group": "GROUP_DUCK_RAIN_SCOUT", "x": [ 0, 6 ], "y": [ 0, 6 ], "repeat": [ 2, 6 ] } ],
+    },
+  },
+  {
+    "type": "mapgen",
+    "method": "json",
+    "nested_mapgen_id": "duck_rain_townbase_amenity",
+    "object": {
+      "mapgensize": [ 7, 7 ],
+      "rows": [
+        "       ",
+        " ~~~~~ ",
+        " ~~~~~ ",
+        "       ",
+        " ~~~~~ ",
+        " ~~~~~ ",
+        "       ",
+      ],
+      "sealed_item": {
+        "~": {
+          "items": { "item": "duck_rain_supplies_hydroponics_seed", "chance": 100 },
+          "furniture": "f_planter_harvest",
+          "chance": 100,
+        },
+      },
+      "place_monster": [ { "group": "GROUP_DUCK_RAIN_SCOUT", "x": [ 0, 6 ], "y": [ 0, 6 ], "repeat": [ 2, 6 ] } ],
+    },
+  },
+  // Vault
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "type": "vehicle_group",
+    "id": "duck_rain_scoutveh",
+    "vehicles": [ [ "duck_rain_scout_plane_battery", 50 ], [ "duck_rain_scout_plane_hydrogen", 20 ] ],
+  },
+  {
+    "type": "vehicle_group",
+    "id": "duck_rain_garage_small",
+    "vehicles": [
+      [ "duck_rain_scout_plane_battery", 50 ],
+      [ "duck_rain_scout_plane_hydrogen", 20 ],
+      // This is intentionally very rare; It is a post-apoc modification for hunting based fuel.
+      // TODO: Add the lamp oil gas bike
+      // [ "duck_rain_scout_bike_gas", 10 ],
+      [ "duck_rain_scout_bike_hydrogen", 30 ],
+      [ "duck_rain_scout_bike_electric", 20 ],
+    ],
+  },
+]

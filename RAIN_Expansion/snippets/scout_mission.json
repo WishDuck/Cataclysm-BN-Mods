@@ -4,6 +4,10 @@
     "category": "duck_rain_scout_mission",
     "text": [
       {
+        "id": "duck_rain_scout_mission_xedra_1",
+        "text": "Spotted a half wrecked XEDRA cargo transport, appears to have been attacked by something, more common then not these days. Was carrying plutonium, dont think if we mind if we steal some of their infinite plutonium shipments...",
+      },
+      {
         "id": "duck_rain_scout_mission_migo_1",
         "text": "Spotted unknown tower, human speech present, unintelligible meaning. Structure appears to have ample self sustaining biological heat producers. Area appears to have unique chemical properties, may be useful to exploit for explosive production.",
       },
@@ -24,16 +28,16 @@
         "text": "Human esque survivor spotted, appears to be growing herds of fungalized creatures, marked as no-fly zone for now. Potential escalation: excellent experimental target.",
       },
       {
+        "id": "duck_rain_scout_mission_fungal_4",
+        "text": "Human survivor camp, heavily fungalized, left a scout bot in the area, if anyone ever burns it down we should attempt to make contact.",
+      },
+      {
         "id": "duck_rain_scout_mission_ws_1",
         "text": "Another one of them spotted. Need to add protection to propellers, managed to hit one, killed the plane instantly, attempting recovery, may fail.",
       },
       {
         "id": "duck_rain_scout_mission_ws_2",
         "text": "Managed to find one, but they just blinked away, the other outran me. Teleporter managed to heal the other, may be useful for further investigation.",
-      },
-      {
-        "id": "duck_rain_scout_mission_ws_3",
-        "text": "They seem to almost have seers, noticed one of their camps on the horizon, but they were already gone, and they didn't return since. Analysis: they may not be hostile.",
       },
     ],
   },

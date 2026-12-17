@@ -6,7 +6,7 @@
     "description": "To invoke the most powerful runes, an external headpiece is needed. This one is fashioned from two large crystalline fragments, and can carry two runic banners.",
     "category": "armor",
     "weight": "500 g",
-    "volume": "2500 mL",
+    "volume": "2500 ml",
     "price": "1 kUSD",
     "price_postapoc": "20 USD",
     "to_hit": 1,
@@ -48,7 +48,7 @@
       { "covers": [ "legs" ], "coverage": 80, "encumbrance": 6 },
       { "covers": [ "arms" ], "coverage": 20, "encumbrance": 0 },
     ],
-    "resistances": { "non_physical": 20 },
+    "resistance": { "non_physical": 20 },
     "flags": [ "FANCY", "ALLOWS_TAIL_SNAKE" ],
   },
   {
@@ -70,7 +70,7 @@
       { "covers": [ "torso" ], "coverage": 60, "encumbrance": 5 },
       { "covers": [ "arms" ], "coverage": 40, "encumbrance": 0 },
     ],
-    "resistances": { "non_physical": 20 },
+    "resistance": { "non_physical": 20 },
     "flags": [ "FANCY", "ALLOWS_TAIL_SNAKE" ],
   },
 ]
