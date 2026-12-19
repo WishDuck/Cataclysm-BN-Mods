@@ -14,3 +14,10 @@ All credit for the following files goes to [Bombastic Slacks](https://github.com
 
 - `bombastic_slacks.jsonc`: Perk info directly taken from DDA traits
 - `bombastic_slacks.lua`: Perk conditions directly taken from DDA data
+
+## The Shadow Ferret
+
+All credit for the following files goes to [The Shadow Ferret](https://github.com/TheShadowFerret)
+
+- `shadow_ferret.jsonc`: Perk info directly taken from DDA traits
+- `shadow_ferret.lua`: Perk conditions directly taken from DDA data
