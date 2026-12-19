@@ -68,6 +68,7 @@ jobs:
           issue_number: ${{ github.event.pull_request.number }}
           script: |
             var fs = require('fs');
+            var issue_number = Number(core.getInput('issue_number'))
             var body = fs.readFileSync('./spell_check_output', 'utf8');
             console.log("Fetching comments of pull request %d of repository %s/%s.", issue_number, context.repo.owner, context.repo.repo);
             const comments = await github.paginate(github.rest.issues.listComments,
