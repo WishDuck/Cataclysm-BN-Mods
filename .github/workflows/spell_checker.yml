@@ -44,9 +44,7 @@ jobs:
 
       - name: Get Nightly Translation Files
         run: |
-          gh release download "nightly" --clobber \
-            DuckPerks.pot \
-            FilthyClothing.pot
+          gh release download "nightly" -p "*.pot"
           
       - name: "Make spell check output"
         run: |
