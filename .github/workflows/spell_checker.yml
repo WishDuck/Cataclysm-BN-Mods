@@ -36,10 +36,10 @@ jobs:
           uv pip install polib "luaparser>=3.3.1"
 
           lang/lang/extract_json_strings.py --project "FilthyClothing" \
-            --output FilthyClothing.pot -i FilthyClothing
+            --output NewFilthyClothing.pot -i FilthyClothing
           lang/lang/dedup_pot_file.py NewFilthyClothing.pot
           lang/lang/extract_json_strings.py --project "DuckPerks" \
-            --output DuckPerks.pot -i DuckPerks
+            --output NewDuckPerks.pot -i DuckPerks
           lang/lang/dedup_pot_file.py NewDuckPerks.pot
 
       - name: Get Nightly Translation Files
