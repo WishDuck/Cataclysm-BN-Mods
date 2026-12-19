@@ -43,8 +43,8 @@ jobs:
           lang/lang/dedup_pot_file.py NewDuckPerks.pot
 
       - name: Get Nightly Translation Files
-        with:
-          github-token: ${{ secrets.GITHUB_TOKEN }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           gh release download "nightly" -p "*.pot"
           
