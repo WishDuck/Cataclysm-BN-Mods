@@ -37,8 +37,6 @@ jobs:
           
       - name: Make Translation Files
         run: |
-          uv venv
-          source .venv/bin/activate
           uv run lang/lang/extract_json_strings.py --project "FilthyClothing" \
             --output NewFilthyClothing.pot -i FilthyClothing
           uv run lang/lang/dedup_pot_file.py NewFilthyClothing.pot
