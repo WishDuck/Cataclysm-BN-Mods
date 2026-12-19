@@ -37,12 +37,14 @@ jobs:
           
       - name: Make Translation Files
         run: |
-          lang/lang/extract_json_strings.py --project "FilthyClothing" \
+          uv venv
+          source .venv/bin/activate
+          uv run lang/lang/extract_json_strings.py --project "FilthyClothing" \
             --output NewFilthyClothing.pot -i FilthyClothing
-          lang/lang/dedup_pot_file.py NewFilthyClothing.pot
-          lang/lang/extract_json_strings.py --project "DuckPerks" \
+          uv run lang/lang/dedup_pot_file.py NewFilthyClothing.pot
+          uv run lang/lang/extract_json_strings.py --project "DuckPerks" \
             --output NewDuckPerks.pot -i DuckPerks
-          lang/lang/dedup_pot_file.py NewDuckPerks.pot
+          uv run lang/lang/dedup_pot_file.py NewDuckPerks.pot
 
       - name: Get Nightly Translation Files
         env:
@@ -52,10 +54,10 @@ jobs:
           
       - name: "Make spell check output"
         run: |
-          .github/tools/pot_diff.py DuckPerks.pot NewDuckPerks.pot -j perks_pot_diff.json
-          .github/tools/pot_diff.py FilthyClothing.pot NewFilthyClothing.pot -j filthy_pot_diff.json
-          .github/tools/merge_pot_diff.py perks_pot_diff.json filthy_pot_diff.json pot_diff.json
-          .github/tools/spell_check_pr.py -i pot_diff.json > spell_check_output
+          uv run .github/tools/pot_diff.py DuckPerks.pot NewDuckPerks.pot -j perks_pot_diff.json
+          uv run .github/tools/pot_diff.py FilthyClothing.pot NewFilthyClothing.pot -j filthy_pot_diff.json
+          uv run .github/tools/merge_pot_diff.py perks_pot_diff.json filthy_pot_diff.json pot_diff.json
+          uv run .github/tools/spell_check_pr.py -i pot_diff.json > spell_check_output
           
       - name: 'Comment on PR'
         if: steps.set-spell-check-retcode.outputs.spell-check-retcode >= 1
