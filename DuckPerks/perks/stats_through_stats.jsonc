@@ -1,0 +1,47 @@
+[
+  {
+    "type": "perk",
+    "id": "duck_perk_speedy_dex",
+    "name": "Speedy Dexterity",
+    "description": "You can manpulate things better and faster then everyone else. Manipulating things is the basis of every action, and thus you take every action faster.",
+    "category": "Major Perk",
+    "enchantments": [
+      {
+        "values": [
+          { "value": "SPEED", "add": { "val": "dexterity", "per": 2 } },
+          { "value": "SPEED", "add": -16 },
+        ],
+      },
+    ],
+  },
+  {
+    "type": "perk",
+    "id": "duck_perk_crafty_int",
+    "name": "Crafty Intelligence",
+    "description": "They always put down the humble survivor. But you see, your smarter then them. You know they are wrong\nGiven your smart enough, every design is intuitive to you, and it takes you practically no time to build things. Just dont be stupid kay?",
+    "category": "Major Perk",
+    "enchantments": [
+      {
+        "values": [
+          { "value": "CRAFTING_SPEED", "multiply": { "val": "intelligence", "per": 0.1 } },
+          { "value": "CRAFTING_SPEED", "multiply": -1 },
+          {
+            "value": "CONSTRUCTION_SPEED",
+            "multiply": { "val": "intelligence", "per": 0.1 },
+          },
+          { "value": "CONSTRUCTION_SPEED", "multiply": -1 },
+        ],
+      },
+    ],
+  },
+  {
+    "type": "perk",
+    "id": "duck_perk_presentient_per",
+    "name": "Presentient Perception",
+    "description": "Your eyes aren't a limitation, the stronger your perception, the more you know around you. Even beyond what most people know.",
+    "category": "Major Perk",
+    "enchantments": [
+      { "values": [ { "value": "CLAIRVOYANCE", "max": { "val": "perception", "per": 0.5 } } ] },
+    ],
+  },
+]

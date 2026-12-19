@@ -1,12 +1,14 @@
 local char_val = {}
 local util = require("utilities")
 local stylish_var = "DUCK_PERK_STYLISH"
+local flag_FANCY = JsonFlagId.new("FANCY")
+local flag_SUPER_FANCY = JsonFlagId.new("SUPER_FANCY")
 
 local stylish_mod = function(item)
   local res = 0
-  if item:has_flag(JsonFlagId.new("FANCY")) then res = res + 1 end
+  if item:has_flag(flag_FANCY) then res = res + 1 end
 
-  if item:has_flag(JsonFlagId.new("SUPER_FANCY")) then res = res + 3 end
+  if item:has_flag(flag_SUPER_FANCY) then res = res + 3 end
   return res
 end
 

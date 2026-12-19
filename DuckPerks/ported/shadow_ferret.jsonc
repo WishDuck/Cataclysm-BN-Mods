@@ -1,0 +1,25 @@
+[
+  // UNPORTED: Gym Rat; We protection isn't useful
+  // UNPORTED: Quickdraw; Item aquire isn't an issue here; No enchantment for it either
+  {
+    "type": "perk",
+    "id": "duck_perk_surgical_strikes",
+    "name": "Surgical Strikes",
+    "description": "Careful aim allows you to take down game with little tissue damage.  Enemies you kill tend to stay intact.",
+    "category": "Perk",
+    "enchantments": [ { "values": [ { "value": "OVERKILL", "add": -30 } ] } ],
+  },
+  {
+    "type": "perk",
+    "id": "duck_perk_chainsaw",
+    "name": "The Great Communicator",
+    "description": "You've always had something to say about ripping apart things with chainsaws. You can swing powered blades faster, but they keep things even less intact.",
+    "category": "Major Perk",
+    "enchantments": [
+      {
+        "conditions": [ "DUCK_WIELDED_MESSY" ],
+        "values": [ { "value": "OVERKILL", "add": 20 }, { "value": "ATTACK_SPEED", "multiply": 0.2 } ],
+      },
+    ],
+  },
+]

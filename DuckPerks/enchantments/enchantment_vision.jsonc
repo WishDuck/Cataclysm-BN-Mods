@@ -4,7 +4,6 @@
     "id": "DUCK_SIGHT_BEYOND_SIGHT",
     "desc": "Allows Sight Of Eldrich Creatures",
     "show_with_species": [ "NETHER", "HORROR", "ABERRATION" ],
-    "show_with_flag": [ "ELECTRIC", "ELECTRONIC" ],
     "vision_desc": { "tile_id": "infrared_creature", "description": "You sense an eldrich critter." },
   },
   {
@@ -14,5 +13,27 @@
     "show_with_flag": [ "ELECTRIC", "ELECTRONIC" ],
     "distance": 5,
     "vision_desc": { "tile_id": "infrared_creature", "description": "You sense an electric critter." },
+  },
+  {
+    "type": "enchantment_vision",
+    "id": "DUCK_SEE_CATS",
+    "desc": "Allows sight of nearby cats",
+    "show_with_faction": [ "cat" ],
+    "distance": 8,
+    "show_normal": true,
+  },
+  {
+    "type": "enchantment_vision",
+    "id": "DUCK_SEE_CAMO",
+    "desc": "Allows sight of camouflaged things",
+    "show_with_flag": [ "CAMOUFLAGE" ],
+    "require_los": true,
+    "same_z_level": true,
+    "distance": 20,
+    // Someone is going to kill me for this
+    "vision_desc": {
+      "tile_id": "mon_cat",
+      "description": "It sneaks around like a cat but certainly isn't one!",
+    },
   },
 ]

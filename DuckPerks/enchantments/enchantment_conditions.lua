@@ -34,8 +34,11 @@ ench_cond.weapon_category_clear = function(who, item)
     -- I.E. DUCK_WEAPON_CAT_SHOTGUNS
     who:remove_value("DUCK_WEAPON_CAT_" .. cat:str())
   end
+  who:remove_value("DUCK_WEAPON_FLAG_MESSY")
   who:set_value("DUCK_WEAPON_CAT_NONE", "TRUE")
 end
+
+local flag_MESSY = JsonFlagId.new("MESSY")
 
 ---@param who Character
 ---@param item Item
@@ -46,6 +49,11 @@ ench_cond.weapon_category_update = function(who, item)
   for _, cat in ipairs(weap_cats) do
     -- I.E. DUCK_WEAPON_CAT_SHOTGUNS
     who:set_value("DUCK_WEAPON_CAT_" .. cat:str(), "TRUE")
+  end
+  if item:has_flag(flag_MESSY) then
+    -- Doing this for each flag is likely expensive
+    -- Just do it for the current ones
+    who:set_value("DUCK_WEAPON_FLAG_MESSY", "TRUE")
   end
   if #weap_cats == 0 then who:set_value("DUCK_WEAPON_CAT_NONE", "TRUE") end
 end

@@ -1,0 +1,55 @@
+[
+  {
+    "type": "perk",
+    "id": "duck_perk_cat_finder",
+    "name": "Cat Hunter",
+    "description": "You always were able to find cats just roaming around your area. Made those hunters very annoyed when you saw them in their hidden corners. Now you just have an intuitive understanding of where they, and other hidden things, are.",
+    "category": "Perk",
+    "enchantments": [ { "special_vision": [ "DUCK_SEE_CATS", "DUCK_SEE_CAMO" ] } ],
+  },
+  // Major Perks
+  // Long shot is the opposite of scattered shots
+  {
+    "type": "perk",
+    "id": "duck_perk_long_shot",
+    "name": "Long Shot",
+    "description": "They always said it was a long shot that you were going to hit it. It was, a really long distance. You dont know how anyone can aim fast though.",
+    "category": "Major Perk",
+    "enchantments": [
+      {
+        "values": [
+          { "value": "RANGED_DISPERSION", "multiply": -1 },
+          { "value": "RANGED_RANGE", "multiply": 1 },
+          { "value": "RANGED_AIM_SPEED", "multiply": -0.5 },
+        ],
+        "conditions": [ "DUCK_WIELDED_RIFLE" ],
+      },
+    ],
+  },
+  {
+    "type": "perk",
+    "id": "duck_perk_scattered_shots",
+    "name": "Scattered Shots",
+    "description": "That thing called \"aiming\"? It's foreign to you. You take the fastest shot you can, and reload as fast as possible. Just make sure you dont have friends nearby.",
+    "category": "Major Perk",
+    "enchantments": [
+      {
+        "values": [
+          { "value": "RANGED_DISPERSION", "multiply": 1 },
+          { "value": "RANGED_RANGE", "multiply": -0.5 },
+          { "value": "RANGED_AIM_SPEED", "multiply": 1 },
+        ],
+        // TODO: Maybe make this more broad?
+        "conditions": [ "DUCK_WIELDED_SHOTGUN" ],
+      },
+    ],
+  },
+  {
+    "type": "perk",
+    "id": "duck_perk_sight_of_flame",
+    "name": "Sight of Flame",
+    "description": "While trapped in the smoldering heat of a migo tower, you figured out you could sense nearby migo... Based only off the fact that they emit even more heat.",
+    "category": "Perk",
+    "enchantments": [ { "special_vision": [ "DUCK_SIGHT_OF_FLAME" ] } ],
+  },
+]
