@@ -3,8 +3,6 @@ name: autofix.ci # needed to securely identify the workflow
 on:
   pull_request:
     paths: [ "**.json", "**.jsonc", "**.md", "**.lua" ]
-  pull_request_target:
-    types: [opened, edited, reopened, synchronize]
 
 jobs:
   autofix:
