@@ -56,7 +56,9 @@ jobs:
           uv run .github/tools/pot_diff.py FilthyClothing.pot NewFilthyClothing.pot -j filthy_pot_diff.json
           uv run .github/tools/merge_pot_diff.py perks_pot_diff.json filthy_pot_diff.json pot_diff.json
           uv run .github/tools/spell_check_pr.py -i pot_diff.json > spell_check_output
-          
+          wc -c spell_check_output | grep -o '[0-9]*' > spell_check_retcode
+          echo "spell-check-retcode=$( cat spell_check_retcode )" >> $GITHUB_OUTPUT
+ 
       - name: 'Comment on PR'
         if: steps.set-spell-check-retcode.outputs.spell-check-retcode >= 1
         uses: actions/github-script@v8
