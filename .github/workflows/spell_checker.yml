@@ -33,7 +33,7 @@ jobs:
           uv python install --default
           uv venv
           source .venv/bin/activate
-          uv pip install polib "luaparser>=3.3.1" regex
+          uv pip install polib "luaparser>=3.3.1" regex pyspellchecker
           
       - name: Make Translation Files
         run: |
