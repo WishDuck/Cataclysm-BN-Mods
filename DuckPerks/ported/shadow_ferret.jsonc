@@ -18,7 +18,7 @@
     "enchantments": [
       {
         "conditions": [ "DUCK_WIELDED_MESSY" ],
-        "values": [ { "value": "OVERKILL", "add": 20 }, { "value": "ATTACK_SPEED", "multiply": 0.2 } ],
+        "values": [ { "value": "OVERKILL", "add": 20 }, { "value": "ATTACK_COST", "multiply": -0.2 } ],
       },
     ],
   },

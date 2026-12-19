@@ -157,6 +157,30 @@ mod.make_clothing_dirty = function(info)
   end
 end
 
+mod.add_dirty = function(worn_items, dirty_mod)
+  for _, item in pairs(worn_items) do
+    local dirtiness = item:get_var_num(dirty_var, 0)
+    dirtiness = dirtiness + dirty_mod
+    item:set_var_num(dirty_var, dirtiness)
+  end
+end
+
+mod.add_effect_dirty = function(info)
+  if not gapi.get_option_bool("DUCK_FILTHYCLOTHING_REDIRTY_CLOTHING_COMBAT") then return end
+  local effect_id = info.effect:get_id():str()
+  -- TODO: Add `teargas` and `smoke` compat when not inhaling it.
+  -- Maybe TODO: Make it only effect outermost layer / worn item on spot
+  if effect_id == "smoke" or effect_id == "teargas" then
+    mod.add_dirty(info.char:get_worn_items(), 3)
+  elseif effect_id == "boomered" or effect_id == "slimed" or effect_id == "corroding" or effect_id == "fetid_goop" then
+    mod.add_dirty(info.char:get_worn_items(), 5)
+  elseif effect_id == "webbed" or effect_id == "spores" then
+    mod.add_dirty(info.char:get_worn_items(), 1)
+  elseif effect_id == "bite" or effect_id == "bleed" or effect_id == "grabbed" then
+    mod.add_dirty(info.char:get_worn_items(), 2)
+  end
+end
+
 ---@param error string Title for UI list to display
 ---@param desc string Extended description for UI list to display
 present_error = function(error, desc)
