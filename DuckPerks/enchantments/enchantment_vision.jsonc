@@ -25,7 +25,7 @@
   {
     "type": "enchantment_vision",
     "id": "DUCK_SEE_CAMO",
-    "desc": "Allows sight of camoflauged things",
+    "desc": "Allows sight of camouflage things",
     "show_with_flag": [ "CAMOUFLAGE" ],
     "require_los": true,
     "same_z_level": true,
