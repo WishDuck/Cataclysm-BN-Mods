@@ -28,13 +28,15 @@ jobs:
           sparse-checkout-cone-mode: false
           fetch-depth: 1
 
-      - name: Make Translation Files
+      - name: Setup UV
         run: |
           uv python install --default
           uv venv
           source .venv/bin/activate
           uv pip install polib "luaparser>=3.3.1"
-
+          
+      - name: Make Translation Files
+        run: |
           lang/lang/extract_json_strings.py --project "FilthyClothing" \
             --output NewFilthyClothing.pot -i FilthyClothing
           lang/lang/dedup_pot_file.py NewFilthyClothing.pot
@@ -50,10 +52,10 @@ jobs:
           
       - name: "Make spell check output"
         run: |
-          python3 ./.github/tools/pot_diff.py DuckPerks.pot NewDuckPerks.pot -j perks_pot_diff.json
-          python3 ./.github/tools/pot_diff.py FilthyClothing.pot NewFilthyClothing.pot -j filthy_pot_diff.json
-          python3 ./.github/tools/merge_pot_diff.py perks_pot_diff.json filthy_pot_diff.json pot_diff.json
-          python3 ./.github/tools/spell_check_pr.py -i pot_diff.json > spell_check_output
+          .github/tools/pot_diff.py DuckPerks.pot NewDuckPerks.pot -j perks_pot_diff.json
+          .github/tools/pot_diff.py FilthyClothing.pot NewFilthyClothing.pot -j filthy_pot_diff.json
+          .github/tools/merge_pot_diff.py perks_pot_diff.json filthy_pot_diff.json pot_diff.json
+          .github/tools/spell_check_pr.py -i pot_diff.json > spell_check_output
           
       - name: 'Comment on PR'
         if: steps.set-spell-check-retcode.outputs.spell-check-retcode >= 1
