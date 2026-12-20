@@ -55,8 +55,8 @@
     "valid_targets": [ "self" ],
     "effect": "target_attack",
     "effect_str": "duck_perk_effect_vengeful",
-    "min_duration": 200,
-    "max_duration": 200,
+    "min_duration": "2 seconds",
+    "max_duration": "2 seconds",
   },
   {
     "type": "effect_type",
@@ -89,8 +89,8 @@
     "valid_targets": [ "self" ],
     "effect": "target_attack",
     "effect_str": "duck_perk_effect_twice_shy",
-    "min_duration": 500,
-    "max_duration": 500,
+    "min_duration": "5 seconds",
+    "max_duration": "5 seconds",
   },
   {
     "type": "effect_type",
@@ -151,8 +151,8 @@
     "valid_targets": [ "self" ],
     "effect": "target_attack",
     "effect_str": "duck_perk_effect_no_uncanny_dodge",
-    "min_duration": 3000,
-    "max_duration": 3000,
+    "min_duration": "30 seconds",
+    "max_duration": "30 seconds",
   },
   {
     "type": "effect_type",
