@@ -8,6 +8,17 @@
   },
   {
     "type": "OPTION",
+    "name": "DUCK_FILTHYCLOTHING_CLEAN_WITH_DIRTY_WATER",
+    "stype": "bool",
+    "scope": "world",
+    "page": "world_default",
+    "group": "duck_filthyclothing",
+    "menu_text": "Clean clothes with dirty water",
+    "tooltip": "Cleaning clothes becomes possible with dirty water",
+    "default": false,
+  },
+  {
+    "type": "OPTION",
     "name": "DUCK_FILTHYCLOTHING_REDIRTY_CLOTHING",
     "stype": "bool",
     "scope": "world",
