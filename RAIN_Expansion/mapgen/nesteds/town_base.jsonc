@@ -1,6 +1,5 @@
 [
-  // Amenities rooms
-  // 
+  // Amenities rooms; 7x7 space
   {
     "type": "mapgen",
     "method": "json",
@@ -90,5 +89,78 @@
       "place_monster": [ { "group": "GROUP_DUCK_RAIN_SCOUT", "x": [ 0, 6 ], "y": [ 0, 6 ], "repeat": [ 2, 6 ] } ],
     },
   },
-  // Vault
+  // Vault; 5x3 space
+  {
+    // Loot: Paint Supplies
+    "type": "mapgen",
+    "method": "json",
+    "nested_mapgen_id": "duck_rain_townbase_vault",
+    "object": {
+      "mapgensize": [ 5, 3 ],
+      "rows": [
+        "SSSS*",
+        "    V",
+        "SSSS*",
+      ],
+      "mapping": {
+        "S": {
+          "terrain": "t_strconc_floor",
+          "furniture": "f_utility_shelf",
+          "items": [ { "item": "spray_can", "repeat": 10, "chance": 100 } ],
+        },
+        "V": {
+          "terrain": "t_strconc_floor",
+          "furniture": "f_safe_l",
+          "items": [ { "item": "super_spray_can", "chance": 100 } ],
+        },
+        "*": { "terrain": "t_strconc_floor", "furniture": "f_olight_on" },
+      },
+    },
+  },
+  {
+    // Loot: Genome Drive Supplies
+    "type": "mapgen",
+    "method": "json",
+    "nested_mapgen_id": "duck_rain_townbase_vault",
+    "object": {
+      "mapgensize": [ 5, 3 ],
+      "rows": [
+        "SSSSS",
+        "  *  ",
+        "SSSSS",
+      ],
+      "mapping": {
+        "S": {
+          "terrain": "t_strconc_floor",
+          "furniture": "f_utility_shelf",
+          "items": [ { "item": "duck_rain_supplies_cloning", "repeat": 2, "chance": 100 } ],
+        },
+        "*": { "terrain": "t_strconc_floor", "furniture": "f_olight_on" },
+      },
+    },
+  },
+  {
+    // Loot: Runed weapons storage
+    "type": "mapgen",
+    "method": "json",
+    "nested_mapgen_id": "duck_rain_townbase_vault",
+    "object": {
+      "mapgensize": [ 5, 3 ],
+      "rows": [
+        "TTRTT",
+        "  *  ",
+        "SSSSS",
+      ],
+      "mapping": {
+        "S": {
+          "terrain": "t_strconc_floor",
+          "furniture": "f_utility_shelf",
+          "items": [ { "item": "duck_rain_runed_printer_weapon_t1", "chance": 100 } ],
+        },
+        "T": { "terrain": "t_strconc_floor", "furniture": "f_table" },
+        "R": { "terrain": "t_strconc_floor", "furniture": "f_duck_rain_runecraft_table" },
+        "*": { "terrain": "t_strconc_floor", "furniture": "f_olight_on" },
+      },
+    },
+  },
 ]

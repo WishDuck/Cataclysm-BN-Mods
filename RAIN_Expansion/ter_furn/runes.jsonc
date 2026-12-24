@@ -1,0 +1,23 @@
+[
+  {
+    "type": "furniture",
+    "id": "f_duck_rain_runecraft_table",
+    "copy-from": "f_table",
+    "name": "R.A.I.N. runecrafting table",
+    "description": "A standard looking table with some integrated slits and tools for precision work. Appears to contain some notes on runecrafting. Whatever that is.",
+    "examine_action": "enchanter",
+    "enchanter_info": [
+      {
+        "id": "DUCK_RAIN_STRENGTH_RUNE_T1",
+        "name": "Runes of Strength",
+        "enchant": "DUCK_RAIN_STRENGTH_RUNE_T1",
+        "count_var": "DUCK_RAIN_RUNE_COUNTER",
+        "max_count": 3,
+        "time_to_enchant": "1 h",
+        "volume_per_time": "500 ml",
+        "volume_time_effect": true,
+        "using": "duck_rain_rune_supplies_t1",
+      },
+    ],
+  },
+]

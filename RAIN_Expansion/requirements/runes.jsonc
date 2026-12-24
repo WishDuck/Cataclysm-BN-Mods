@@ -1,0 +1,16 @@
+[
+  {
+    "type": "requirement",
+    "id": "duck_rain_rune_supplies_t1",
+    "components": [ [ [ "leech_flower", 1 ], [ "meat_bark", 5 ], [ "meat_frond", 10 ] ] ],
+    // NOTE: if basegame ever gets a collection like this use it.
+    "tools": [
+      [
+        [ "rock_quern", -1 ],
+        [ "clay_quern", -1 ],
+        [ "mortar_pestle", -1 ],
+        [ "food_processor", 10 ],
+      ],
+    ],
+  },
+]

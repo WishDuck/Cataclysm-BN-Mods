@@ -1,0 +1,14 @@
+[
+  {
+    // Runed weapons, tier 1; I.E. found in townbase
+    "type": "item_group",
+    "id": "duck_rain_runed_printer_weapon_t1",
+    "subtype": "distribution",
+    "entries": [
+      {
+        "group": "duck_rain_supplies_printer_weapon",
+        "relic": { "relicgen": "duck_rain_runes_weapon_t1", "randomize_name": true },
+      },
+    ],
+  },
+]

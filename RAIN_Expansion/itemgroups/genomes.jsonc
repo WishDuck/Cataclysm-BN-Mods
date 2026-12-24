@@ -1,0 +1,203 @@
+[
+  {
+    "type": "item_group",
+    "id": "duck_rain_digital_genome_sample_cats",
+    "subtype": "distribution",
+    "items": [
+      {
+        "item": "digital_genome_sample",
+        "prob": 1,
+        "container-item": "usb_drive",
+        "vars": [
+          { "name": "specimen_sample", "value": "mon_cat_bengal" },
+          // Overly large value here; Guarentees completion
+          { "name": "specimen_sample_progress", "value": "10" },
+        ],
+      },
+      {
+        "item": "digital_genome_sample",
+        "prob": 3,
+        "container-item": "usb_drive",
+        "vars": [
+          { "name": "specimen_sample", "value": "mon_cat_black" },
+          // Overly large value here; Guarentees completion
+          { "name": "specimen_sample_progress", "value": "10" },
+        ],
+      },
+      {
+        "item": "digital_genome_sample",
+        "container-item": "usb_drive",
+        "prob": 1,
+        "vars": [
+          { "name": "specimen_sample", "value": "mon_cat_calico" },
+          // Overly large value here; Guarentees completion
+          { "name": "specimen_sample_progress", "value": "10" },
+        ],
+      },
+      {
+        "item": "digital_genome_sample",
+        "container-item": "usb_drive",
+        "prob": 1,
+        "vars": [
+          { "name": "specimen_sample", "value": "mon_cat_devon_rex" },
+          // Overly large value here; Guarentees completion
+          { "name": "specimen_sample_progress", "value": "10" },
+        ],
+      },
+      {
+        "item": "digital_genome_sample",
+        "container-item": "usb_drive",
+        "prob": 1,
+        "vars": [
+          { "name": "specimen_sample", "value": "mon_cat_chonker" },
+          // Overly large value here; Guarentees completion
+          { "name": "specimen_sample_progress", "value": "10" },
+        ],
+      },
+      {
+        "item": "digital_genome_sample",
+        "container-item": "usb_drive",
+        "prob": 2,
+        "vars": [
+          { "name": "specimen_sample", "value": "mon_cat_mutant_prism" },
+          // Overly large value here; Guarentees completion
+          { "name": "specimen_sample_progress", "value": "10" },
+        ],
+      },
+      {
+        "item": "digital_genome_sample",
+        "container-item": "usb_drive",
+        "prob": 1,
+        "vars": [
+          { "name": "specimen_sample", "value": "mon_cat_longhair" },
+          // Overly large value here; Guarentees completion
+          { "name": "specimen_sample_progress", "value": "10" },
+        ],
+      },
+      {
+        "item": "digital_genome_sample",
+        "container-item": "usb_drive",
+        "prob": 1,
+        "vars": [
+          { "name": "specimen_sample", "value": "mon_cat_maine_coon" },
+          // Overly large value here; Guarentees completion
+          { "name": "specimen_sample_progress", "value": "10" },
+        ],
+      },
+      {
+        "item": "digital_genome_sample",
+        "container-item": "usb_drive",
+        "prob": 1,
+        "vars": [
+          { "name": "specimen_sample", "value": "mon_cat_persian" },
+          // Overly large value here; Guarentees completion
+          { "name": "specimen_sample_progress", "value": "10" },
+        ],
+      },
+      {
+        "item": "digital_genome_sample",
+        "container-item": "usb_drive",
+        "prob": 1,
+        "vars": [
+          { "name": "specimen_sample", "value": "mon_cat" },
+          // Overly large value here; Guarentees completion
+          { "name": "specimen_sample_progress", "value": "10" },
+        ],
+      },
+      {
+        "item": "digital_genome_sample",
+        "container-item": "usb_drive",
+        "prob": 1,
+        "vars": [
+          { "name": "specimen_sample", "value": "mon_cat_siamese" },
+          // Overly large value here; Guarentees completion
+          { "name": "specimen_sample_progress", "value": "10" },
+        ],
+      },
+      {
+        "item": "digital_genome_sample",
+        "container-item": "usb_drive",
+        "prob": 1,
+        "vars": [
+          { "name": "specimen_sample", "value": "mon_cat_sphynx" },
+          // Overly large value here; Guarentees completion
+          { "name": "specimen_sample_progress", "value": "10" },
+        ],
+      },
+      {
+        "item": "digital_genome_sample",
+        "container-item": "usb_drive",
+        "prob": 1,
+        "vars": [
+          { "name": "specimen_sample", "value": "mon_cat_tabby" },
+          // Overly large value here; Guarentees completion
+          { "name": "specimen_sample_progress", "value": "10" },
+        ],
+      },
+      {
+        "item": "digital_genome_sample",
+        "container-item": "usb_drive",
+        "prob": 2,
+        "vars": [
+          { "name": "specimen_sample", "value": "mon_cat_void" },
+          // Overly large value here; Guarentees completion
+          { "name": "specimen_sample_progress", "value": "10" },
+        ],
+      },
+    ],
+  },
+  {
+    "type": "item_group",
+    "id": "duck_rain_digital_genome_sample_meat",
+    "subtype": "distribution",
+    "items": [
+      {
+        "item": "digital_genome_sample",
+        "prob": 1,
+        "container-item": "usb_drive",
+        "vars": [
+          { "name": "specimen_sample", "value": "mon_cow" },
+          // Overly large value here; Guarentees completion
+          { "name": "specimen_sample_progress", "value": "10" },
+        ],
+      },
+      {
+        "item": "digital_genome_sample",
+        "prob": 1,
+        "container-item": "usb_drive",
+        "vars": [
+          { "name": "specimen_sample", "value": "mon_sheep" },
+          // Overly large value here; Guarentees completion
+          { "name": "specimen_sample_progress", "value": "10" },
+        ],
+      },
+      {
+        "item": "digital_genome_sample",
+        "prob": 1,
+        "container-item": "usb_drive",
+        "vars": [
+          { "name": "specimen_sample", "value": "mon_chicken" },
+          // Overly large value here; Guarentees completion
+          { "name": "specimen_sample_progress", "value": "10" },
+        ],
+      },
+    ],
+  },
+  {
+    "type": "item_group",
+    "id": "duck_rain_digital_genome_sample_duck",
+    "subtype": "distribution",
+    "items": [
+      {
+        "item": "digital_genome_sample",
+        "prob": 10,
+        "container-item": "usb_drive",
+        "vars": [
+          { "name": "specimen_sample", "value": "mon_duck" },
+          // Overly large value here; Guarentees completion
+          { "name": "specimen_sample_progress", "value": "10" },
+        ],
+      },
+    ],
+  },
+]

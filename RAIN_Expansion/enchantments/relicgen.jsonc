@@ -1,0 +1,32 @@
+[
+  {
+    "type": "relicgen",
+    "id": "duck_rain_runes_weapon_t1",
+    // Very low power due to it being early experiments
+    "min_power": 1,
+    "max_power": 2,
+    "name_prefix": [ { "prefix": "runed", "weight": 1 } ],
+    "effects": [
+      // Positive T1 Effects
+      {
+        "min_count": 2,
+        "max_count": 2,
+        "effects": [
+          { "weight": 1, "cost": 1, "enchantments": "DUCK_RAIN_STRENGTH_RUNE_T1" },
+          { "weight": 1, "cost": 1, "enchantments": "DUCK_RAIN_PRECISION_RUNE_T1" },
+          { "weight": 1, "cost": 1, "enchantments": "DUCK_RAIN_PIERCING_RUNE_T1" },
+          { "weight": 1, "cost": 1, "enchantments": "DUCK_RAIN_FEATHERWEIGHT_RUNE_T1" },
+        ],
+      },
+      // Mixed T1 Effects
+      {
+        "min_count": 0,
+        "max_count": 1,
+        "effects": [
+          { "weight": 1, "cost": 0, "enchantments": "DUCK_RAIN_ANCHOR_RUNE_T1" },
+          { "weight": 1, "cost": 0, "enchantments": "DUCK_RAIN_NIMBLE_RUNE_T1" },
+        ],
+      },
+    ],
+  },
+]

@@ -98,6 +98,74 @@
       { "item": "duck_rain_propeller_carbon", "prob": 2 },
     ],
   },
+  // Supplies Carbon Printer
+  // This is what is in printers during spawn.
+  {
+    "type": "item_group",
+    "id": "duck_rain_supplies_printer",
+    "subtype": "distribution",
+    "entries": [
+      // This could be either an input or output
+      { "item": "carbon_fiber_filament", "count": [ 100, 400 ], "prob": 10 },
+      { "group": "duck_rain_supplies_printer_weapon", "prob": 3 },
+      { "group": "duck_rain_supplies_printer_armor", "prob": 2 },
+      { "group": "duck_rain_supplies_printer_vehicle", "prob": 10 },
+    ],
+  },
+  // TODO: Maybe make a second process which covers these in runes?
+  // Generally negative in the town base of course.
+  {
+    "type": "item_group",
+    "id": "duck_rain_supplies_printer_weapon",
+    "subtype": "distribution",
+    "entries": [
+      // Bows and arrows were toyed with, and cf was cheap enough
+      // To make this bulk operation possible
+      { "item": "arrow_cf", "count": [ 10, 50 ], "prob": 2 },
+      { "item": "bolt_cf", "count": [ 10, 50 ], "prob": 2 },
+      { "item": "crossbow_carbon", "prob": 1 },
+      // Experimentation on guns was also attempted, more common
+      // CF was once again used as the supplies were practically free
+      // Pistols are smaller -> thus less space for experiments and thus rarer
+      { "item": "carbon_pistol", "prob": 2 },
+      { "item": "carbon_rifle", "prob": 3 },
+      // Next comes the unarmed weapons, they were about as rare as pistols due to the size
+      { "item": "katar_carbon", "prob": 2 },
+      { "item": "jamadhar_carbon", "prob": 2 },
+      // People wanted to believe in swords but they also suffered from limited
+      // carbon fiber space; Cool factor is why some of them are 3
+      { "item": "sword_carbon", "prob": 3 },
+      { "item": "broadsword_carbon", "prob": 2 },
+      { "item": "nodachi_carbon", "prob": 3 },
+      { "item": "greatsword_carbon", "prob": 2 },
+      { "item": "knife_carbon", "prob": 2 },
+      // Spears were the main target of research, mainly due to the size and them being
+      // Actually good weapons
+      { "item": "spear_carbon", "prob": 6 },
+    ],
+  },
+  {
+    "type": "item_group",
+    "id": "duck_rain_supplies_printer_armor",
+    "subtype": "distribution",
+    "entries": [
+      { "item": "carbon_shield", "prob": 10 },
+      { "item": "carbon_buckler", "prob": 10 },
+      { "item": "armor_carbonplate", "prob": 5 },
+    ],
+  },
+  {
+    "type": "item_group",
+    "id": "duck_rain_supplies_printer_vehicle",
+    "subtype": "distribution",
+    "entries": [
+      { "item": "frame_carbon", "prob": 10 },
+      { "item": "cargo_rack_carbon", "prob": 2 },
+      { "item": "carbon_plate", "prob": 10, "count": 2 },
+      { "item": "sheet_carbon", "prob": 5, "count": 3 },
+      { "item": "wing_carbon_item", "prob": 5 },
+    ],
+  },
   // Supplies Carbon
   // This is supplies for producing carbon fiber things
   // Including carbon fiber itself
@@ -142,7 +210,8 @@
       { "item": "solar_panel_v3", "prob": 2 },
     ],
   },
-  // Hydroponics supplies
+  // Supplies Hydroponics
+  // Individual seeds; What is put inside the hydroponics
   {
     "type": "item_group",
     "id": "duck_rain_supplies_hydroponics_seed",
@@ -153,6 +222,37 @@
       { "item": "seed_blackberries", "prob": 20 },
       { "item": "seed_blueberries", "prob": 20 },
       { "item": "seed_strawberries", "prob": 20 },
+    ],
+  },
+  // Supplies Cloning
+  {
+    "type": "item_group",
+    "id": "duck_rain_supplies_cloning",
+    "subtype": "distribution",
+    "items": [
+      { "item": "biomaterial", "prob": 10, "count": [ 10, 30 ] },
+      { "group": "duck_rain_supplies_cloning_genomes", "prob": 20 },
+      { "group": "duck_rain_supplies_cloning_tools", "prob": 5 },
+    ],
+  },
+  {
+    "type": "item_group",
+    "id": "duck_rain_supplies_cloning_genomes",
+    "subtype": "distribution",
+    "items": [
+      { "group": "duck_rain_digital_genome_sample_duck", "prob": 10 },
+      { "group": "duck_rain_digital_genome_sample_cats", "prob": 30 },
+      { "group": "duck_rain_digital_genome_sample_meat", "prob": 5 },
+    ],
+  },
+  {
+    "type": "item_group",
+    "id": "duck_rain_supplies_cloning_tools",
+    "subtype": "distribution",
+    "items": [
+      { "item": "embryo_empty", "prob": 10 },
+      { "item": "dna_editor", "prob": 5 },
+      { "item": "genome_sampler", "prob": 8 },
     ],
   },
 ]

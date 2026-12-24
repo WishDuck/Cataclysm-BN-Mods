@@ -1,0 +1,51 @@
+[
+  // T1 Weapon Effects
+  {
+    "type": "enchantment",
+    "id": "DUCK_RAIN_STRENGTH_RUNE_T1",
+    "conditions": [ "WIELD" ],
+    "values": [ { "value": "STRENGTH", "add": 1 }, { "value": "OVERKILL", "add": 10 } ],
+  },
+  {
+    "type": "enchantment",
+    "id": "DUCK_RAIN_PRECISION_RUNE_T1",
+    "conditions": [ "WIELD" ],
+    "values": [
+      { "value": "MELEE_HIT", "add": 1 },
+      { "value": "RANGED_RELOAD_TIME", "multiply": -0.1 },
+    ],
+  },
+  {
+    "type": "enchantment",
+    "id": "DUCK_RAIN_PIERCING_RUNE_T1",
+    "conditions": [ "WIELD" ],
+    "values": [
+      { "value": "RANGED_ARMOR_PENETRATION", "add": 3 },
+      { "value": "MELEE_ARMOR_PENETRATION", "add": 3 },
+    ],
+  },
+  {
+    "type": "enchantment",
+    "id": "DUCK_RAIN_FEATHERWEIGHT_RUNE_T1",
+    "conditions": [ "WIELD" ],
+    "values": [ { "value": "WEIGHTMOD_WEAPON", "multiply": -1 }, { "value": "ATTACK_COST", "add": -5 } ],
+  },
+  {
+    "type": "enchantment",
+    "id": "DUCK_RAIN_ANCHOR_RUNE_T1",
+    "conditions": [ "WIELD" ],
+    "values": [
+      { "value": "MOVE_COST", "multiply": 0.25 },
+      { "value": "ATTACK_COST", "multiply": -0.15 },
+    ],
+  },
+  {
+    "type": "enchantment",
+    "id": "DUCK_RAIN_NIMBLE_RUNE_T1",
+    "conditions": [ "WIELD" ],
+    "values": [
+      { "value": "ATTACK_COST", "multiply": 0.15 },
+      { "value": "MOVE_COST", "multiply": -0.25 },
+    ],
+  },
+]

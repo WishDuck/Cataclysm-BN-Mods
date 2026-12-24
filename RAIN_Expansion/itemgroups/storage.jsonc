@@ -4,10 +4,10 @@
     "type": "item_group",
     "subtype": "collection",
     "entries": [
-      { "group": "harddrugs", "prob": 50, "count": [ 1, 3 ] },
-      { "group": "drugs_analgesic", "prob": 50, "count": [ 1, 3 ] },
-      { "group": "surgery", "prob": 60 },
-      { "item": "anesthetic_kit", "prob": 70 },
+      { "group": "harddrugs", "prob": 75, "count": [ 1, 3 ] },
+      { "group": "drugs_analgesic", "prob": 75, "count": [ 1, 3 ] },
+      { "group": "surgery", "prob": 80 },
+      { "item": "anesthetic_kit", "prob": 75 },
     ],
   },
 ]
