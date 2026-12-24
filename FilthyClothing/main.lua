@@ -9,6 +9,7 @@ local clean_activity = ActivityTypeId.new("ACT_CLEAN")
 local clothing_morale = MoraleTypeDataId.new("morale_clothing_freshness")
 
 local cleaning_requirement_id = "duck_cleaning_requirement"
+local cleaning_requirement_both_id = "duck_cleaning_requirement_both"
 
 ---@type MaterialTypeId
 local flesh = MaterialTypeId.new("flesh")
@@ -200,8 +201,18 @@ end
 get_cleaning_charges = function(item) return math.ceil(item:volume(true):to_milliliter() / 500) end
 
 ---@return RequirementData
+get_base_cleaning_requirement = function()
+  local do_dirty = gapi.get_option_bool("DUCK_FILTHYCLOTHING_CLEAN_WITH_DIRTY_WATER")
+  if do_dirty then
+    return requirements.get(cleaning_requirement_both_id)
+  else
+    return requirements.get(cleaning_requirement_id)
+  end
+end
+
+---@return RequirementData
 get_cleaning_requirements = function(item)
-  local requirement = requirements.get(cleaning_requirement_id)
+  local requirement = get_base_cleaning_requirement()
   if requirement == nil then
     gdebug.debugmsg("Somehow the cleaning requirement `duck_cleaning_requirement` was invalid")
     return RequirementData.new()
@@ -212,7 +223,7 @@ end
 
 ---@return RequirementData
 get_bulk_cleaning_requirements = function()
-  local requirement = requirements.get(cleaning_requirement_id)
+  local requirement = get_base_cleaning_requirement()
   if requirement == nil then
     gdebug.debugmsg("Somehow the cleaning requirement `duck_cleaning_requirement` was invalid")
     return RequirementData.new()

@@ -22,9 +22,11 @@
   {
     "id": "duck_cleaning_requirement",
     "type": "requirement",
-    "components": [
-      [ [ "water_clean", 1 ] ],
-      [ [ "soap_flakes", 2 ], [ "soapy_water", 1 ], [ "soap", 1 ], [ "detergent", 1 ] ],
-    ],
+    "components": [ [ [ "water_clean", 1 ] ], [ [ "soap_any", 1, "LIST" ] ] ],
+  },
+  {
+    "id": "duck_cleaning_requirement_both",
+    "type": "requirement",
+    "components": [ [ [ "water_clean", 1 ], [ "water", 1 ] ], [ [ "soap_any", 1, "LIST" ] ] ],
   },
 ]

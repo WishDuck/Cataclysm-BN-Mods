@@ -1,0 +1,62 @@
+[
+  {
+    "type": "effect_type",
+    "id": "smoke",
+    "copy-from": "smoke",
+    "extend": { "flags": [ "EFFECT_LUA_ON_ADDED" ] },
+  },
+  {
+    "type": "effect_type",
+    "id": "teargas",
+    "copy-from": "teargas",
+    "extend": { "flags": [ "EFFECT_LUA_ON_ADDED" ] },
+  },
+  {
+    "type": "effect_type",
+    "id": "boomered",
+    "copy-from": "boomered",
+    "extend": { "flags": [ "EFFECT_LUA_ON_ADDED" ] },
+  },
+  {
+    "type": "effect_type",
+    "id": "slimed",
+    "copy-from": "slimed",
+    "extend": { "flags": [ "EFFECT_LUA_ON_ADDED" ] },
+  },
+  {
+    "type": "effect_type",
+    "id": "corroding",
+    "copy-from": "corroding",
+    "extend": { "flags": [ "EFFECT_LUA_ON_ADDED" ] },
+  },
+  {
+    "type": "effect_type",
+    "id": "webbed",
+    "copy-from": "webbed",
+    "extend": { "flags": [ "EFFECT_LUA_ON_ADDED" ] },
+  },
+  {
+    "type": "effect_type",
+    "id": "spores",
+    "copy-from": "spores",
+    "extend": { "flags": [ "EFFECT_LUA_ON_ADDED" ] },
+  },
+  {
+    "type": "effect_type",
+    "id": "bite",
+    "copy-from": "bite",
+    "extend": { "flags": [ "EFFECT_LUA_ON_ADDED" ] },
+  },
+  {
+    "type": "effect_type",
+    "id": "bleed",
+    "copy-from": "bleed",
+    "extend": { "flags": [ "EFFECT_LUA_ON_ADDED" ] },
+  },
+  {
+    "type": "effect_type",
+    "id": "grabbed",
+    "copy-from": "grabbed",
+    "extend": { "flags": [ "EFFECT_LUA_ON_ADDED" ] },
+  },
+]
