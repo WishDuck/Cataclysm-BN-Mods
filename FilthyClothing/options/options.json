@@ -25,7 +25,7 @@
     "page": "world_default",
     "group": "duck_filthyclothing",
     "menu_text": "Equipped Clothing Becomes Filthy",
-    "tooltip": "Weather equipped clothing will become filthy over time",
+    "tooltip": "Whether equipped clothing will become filthy over time",
     "default": true,
   },
   {
@@ -36,7 +36,7 @@
     "page": "world_default",
     "group": "duck_filthyclothing",
     "menu_text": "Equipped Clothing Becomes Filthy Throughout Combat",
-    "tooltip": "Weather equipped clothing will become filthy throughout combat via effects",
+    "tooltip": "Whether equipped clothing will become filthy throughout combat via effects",
     "default": true,
     "deps": [ { "option": "DUCK_FILTHYCLOTHING_REDIRTY_CLOTHING" } ],
   },
